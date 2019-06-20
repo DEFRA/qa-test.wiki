@@ -5,4 +5,4 @@ For now, all the content is available from the [main page](../).
 To compare the formats:
 
 * [Accessibility in readme format](https://github.com/DEFRA/qa-test/tree/master/accessibility)
-* [Accessibility in wiki format](/wiki/accessibility)
+* [Accessibility in wiki format](https://github.com/DEFRA/qa-test/wiki/Accessibility)
