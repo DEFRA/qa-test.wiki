@@ -1,4 +1,6 @@
-This is an alternative wiki page for our accessibility content. For now, the [main accessibility page is here](../accessibility).
+This is an alternative wiki page for our accessibility content. Not all the links will work yet. For now, the [main accessibility page is here](../accessibility).
+
+## Copy of page content
 
 All of our digital services must be accessible and inclusive to everyone who needs them.
 
