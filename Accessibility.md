@@ -1,4 +1,4 @@
-This is an alternative wiki page for our accessibility content. Not all the links will work yet. For now, the [main accessibility page is here](../accessibility).
+This is an alternative wiki page for our accessibility content. Not all the links will work yet. For now, the [main accessibility page is here](https://github.com/DEFRA/qa-test/tree/master/accessibility).
 
 ## Copy of page content
 
