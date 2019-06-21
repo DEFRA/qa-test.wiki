@@ -19,5 +19,4 @@ We recommend that you use Chrome to access this wiki.
 
 * [[How to edit]]
 * [[Why GitHub]]?
-
-* [[Wiki to do]]
+* [[Wiki to do list]]
