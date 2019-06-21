@@ -12,6 +12,8 @@ Access the page you want and click Edit.
 
 Edit the page using [Markdown](https://guides.github.com/features/mastering-markdown/) format.
 
+Add links to other pages using double square brackets and the exact title of the page on the right hand side. For example `[[How to edit]]`.
+
 When you've finished, add a comment at the bottom to summarise what the change is and save your changes.
 
 ## Guidelines
