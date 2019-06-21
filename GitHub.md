@@ -42,7 +42,7 @@ You should now be ready to start work on a repository.
 * Everyone makes mistakes, so always get a colleague to review your pull requests.
 * [Coding principles](https://github.com/DEFRA/software-development-standards/blob/master/principles/coding_principles.md) also apply to QA.
 
-## The GitHub process
+## Updating your code through GitHub
 
 This guidance is based on the [software development standards for pull requests](https://github.com/DEFRA/software-development-standards/blob/master/processes/pull_requests.md), tailored to a QA audience.
 
