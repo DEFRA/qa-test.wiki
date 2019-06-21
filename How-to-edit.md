@@ -23,9 +23,9 @@ We want this wiki to be as easy to collaborate on as possible. However, here are
 * Don't duplicate information that's already in the public domain. Link to it instead.
 * Don't publish sensitive information, such as personal details.
 * If you're planning to make drastic changes, such as deleting a page, then speak to one of the people who worked on it previously first.
-* Test any links you've created or updated
+* Test any links you've created or updated.
 * If anywhere else links to these pages then update those links too.
 
 ## Making changes via GitHub
 
-You can also make changes under the [GitHub change process](https://github.com/DEFRA/qa-test/wiki/GitHub). Make sure you clone the [wiki part of the repository]() rather than the qa-test repository.
+You can also make changes under the [GitHub change process](https://github.com/DEFRA/qa-test/wiki/GitHub). Make sure you clone the [wiki part of the repository](https://github.com/DEFRA/qa-test.wiki.git) rather than the parent qa-test repository, as these are under separate code control.
