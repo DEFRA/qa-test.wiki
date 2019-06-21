@@ -10,6 +10,7 @@ Contact us on Defra Digital or UK Government Digital Slack.
 
 * [[Accessibility]]
     * [[Accessibility checklist]]
+* [[Automation]]
 * [[GitHub]]
 
 ### Help and support
