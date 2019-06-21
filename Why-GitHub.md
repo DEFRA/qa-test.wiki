@@ -1,4 +1,4 @@
-Why are we putting our information on GitHub?
+## Why are we putting our information on GitHub?
 
 We [work in the open by default](https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open) and GitHub is the easiest way to do this. It has the advantages of being:
 
