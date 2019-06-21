@@ -1,8 +1,12 @@
-# This is a test to see if GitHub's wiki format is any good.
+## Defra quality assurance and test wiki
 
-For now, all the content is available from the [main page](../).
+### Guides
 
-To compare the formats:
+* [[Accessibility]]
+* * [[Accessibility checklist]]
+* [[GitHub]]
 
-* [Accessibility in readme format](https://github.com/DEFRA/qa-test/tree/master/accessibility)
-* [Accessibility in wiki format](https://github.com/DEFRA/qa-test/wiki/Accessibility)
+### Help and support
+
+* [[How to edit]]
+* [[Why GitHub]]?
