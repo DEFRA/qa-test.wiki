@@ -30,4 +30,4 @@ We want this wiki to be as easy to collaborate on as possible. However, here are
 
 ## Making changes via GitHub
 
-You can also make changes under the [GitHub change process](https://github.com/DEFRA/qa-test/wiki/GitHub). Make sure you clone the [wiki part of the repository](https://github.com/DEFRA/qa-test.wiki.git) rather than the parent qa-test repository, as these are under separate code control.
+You can also make changes under the [GitHub change process](https://github.com/DEFRA/qa-test/wiki/GitHub). Make sure you clone the [wiki part of the repository](https://github.com/DEFRA/qa-test/wiki) rather than the parent qa-test repository, as these are under separate code control.
