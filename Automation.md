@@ -12,21 +12,21 @@ You should use one of the recommended Defra frameworks.  These are still under d
 
 You will need the following, as a minimum, to get started:
 
-A willingness to learn, read, adapt and write simple code in the language of your chosen framework.
-An off-network Mac or PC with Wi-Fi and the ability to access your test environment.
-A [[Github]]​ account, and access to https://github.com/defra .
-Basic familiarity with the Shell (Terminal) or Command Line Interface.  List of Mac Terminal commands​.
-Browserstack access, if carrying out cross-browser testing.
-A script editor, such as Atom for Mac, Notepad++ for PC, Sublime Text, or Visual Studio.
+* A willingness to learn, read, adapt and write simple code in the language of your chosen framework.
+* An off-network Mac or PC with Wi-Fi and the ability to access your test environment.
+* A [[Github]]​ account, and access to https://github.com/defra .
+* Basic familiarity with the Shell (Terminal) or Command Line Interface. [List of Mac Terminal commands​](https://gist.github.com/poopsplat/7195274)
+* Browserstack access, if carrying out cross-browser testing.
+* A script editor, such as Atom for Mac, Notepad++ for PC, Sublime Text, or Visual Studio.
 
 ## Next steps
 
-Do some basic Github training and set up your machine.  Wiki page: [[GitHub]]
-On a Mac, installing Homebrew makes each installation of each component much easier.
-Install any dependencies.  These depend on the framework you're using - check the Readme in a similar repository to the one you're working from.
-Clone an existing repository and try and get the tests to run, using the instructions in the Readme file.
-Adapt the repository's structure and create your own.
-Get a colleague to review your tests as you make changes.  You do this by creating pull requests in [[GitHub]].
+* Do some basic Github training and set up your machine.  Wiki page: [[GitHub]]
+* On a Mac, installing Homebrew makes each installation of each component much easier.
+* Install any dependencies.  These depend on the framework you're using - check the Readme in a similar repository to the one you're working from.
+* Clone an existing repository and try and get the tests to run, using the instructions in the Readme file.
+* Adapt the repository's structure and create your own.
+* Get a colleague to review your tests as you make changes.  You do this by creating pull requests in [[GitHub]].
  
 ## Cucumber test structure
 ​
@@ -80,7 +80,7 @@ You'll need to identify each object uniquely as “the only element, or elements
  
 Rather than putting lots of code into step definitions, it’s good practice to put repeatable functions into the page objects, or independent helper functions instead, so that you don’t have to keep repeating the code.
  
-More information on page objects​ (LINK)
+[More information on page objects](https://martinfowler.com/bliki/PageObject.html)
  
 ### Config files
 
@@ -102,16 +102,11 @@ How you do this depends on your framework.  For example:
 
 ## Repositories
 
-Data Returns (Node.JS)
-Flood Risk Activity Exemptions​ (Ruby)
-I Want to Fish (Node.JS)
-Project Application and Funding Service (Ruby)
-Waste Carriers​ (Ruby)
-Waste Exemptions​ (Ruby)
-Waste Permits (Node.JS)
-Water Abstraction​ (Ruby)​
-
-## Further resources
-
-Weekly email on Selenium tricks: http://elementalselenium.com/​
-[[Github]]​ guide
+[Data Returns](https://github.com/DEFRA/data-returns-acceptance-tests) (Node.JS)
+[Flood Risk Activity Exemptions](https://github.com/DEFRA/flood-risk-acceptance-tests)​ (Ruby)
+[Rod catch returns](https://github.com/DEFRA/rod-catch-returns-frontend-tests) (Node.JS)
+[Project Application and Funding Service](https://github.com/DEFRA/pafs-acceptance-tests) (Ruby)
+[Waste Carriers](https://github.com/DEFRA/waste-carriers-acceptance-tests)​ (Ruby)
+[Waste Exemptions](https://github.com/DEFRA/waste-exemptions-acceptance-tests)​ (Ruby)
+[Waste Permits](https://github.com/DEFRA/waste-permits-acceptance-tests) (Node.JS)
+[Water Abstraction](https://github.com/DEFRA/water-abstraction-acceptance-tests)​ (Ruby)​
