@@ -29,14 +29,16 @@ You will need the following, as a minimum, to get started:
 * Get a colleague to review your tests as you make changes.  You do this by creating pull requests in [[GitHub]].
  
 ## Cucumber test structure
-​
+
 You don’t need to start from scratch.  There are plenty of repositories out there you can copy from and adapt - find the one most similar to your project.  They should all follow a similar structure:
 
 ### Features
 
 Features are the top-level statements that drive your tests.  These are written in plain English,​​ in Gherkin format (Given/When/Then).
 
-Given reflects the start state of the test, When reflects the thing the user does, and Then shows the end state.
+There are frameworks, such as [Cypress](https://www.cypress.io/) and [Protractor](https://www.protractortest.org/), which can work without Cucumber and Gherkin, and don't need feature files. We have not yet adopted these in Defra.
+
+**Given** reflects the start state of the test, **When** reflects the thing the user does, and **Then** shows the end state.
 
 Best practice is to only have one Given, When and Then per scenario, so you’re only testing one thing at a time.  If you can’t explain each step in a single line, then pad out the Givens and Thens with some Ands.
 
@@ -100,13 +102,13 @@ How you do this depends on your framework.  For example:
 * In Node.JS, you set a single Browserstack config file containing the configuration for all browsers.  It can run these tests in parallel.
 * Be prepared for your test suite behaving differently in each browser.  Initially, you're likely to face more issues with the test suite (false positives), than real defects with the service.  However, by updating your tests, you'll create more resilient code that works on multiple browsers.
 
-## Repositories
+## Test repositories
 
-[Data Returns](https://github.com/DEFRA/data-returns-acceptance-tests) (Node.JS)
-[Flood Risk Activity Exemptions](https://github.com/DEFRA/flood-risk-acceptance-tests)​ (Ruby)
-[Rod catch returns](https://github.com/DEFRA/rod-catch-returns-frontend-tests) (Node.JS)
-[Project Application and Funding Service](https://github.com/DEFRA/pafs-acceptance-tests) (Ruby)
-[Waste Carriers](https://github.com/DEFRA/waste-carriers-acceptance-tests)​ (Ruby)
-[Waste Exemptions](https://github.com/DEFRA/waste-exemptions-acceptance-tests)​ (Ruby)
-[Waste Permits](https://github.com/DEFRA/waste-permits-acceptance-tests) (Node.JS)
-[Water Abstraction](https://github.com/DEFRA/water-abstraction-acceptance-tests)​ (Ruby)​
+* [Data Returns](https://github.com/DEFRA/data-returns-acceptance-tests) (Node.JS)
+* [Flood Risk Activity Exemptions](https://github.com/DEFRA/flood-risk-acceptance-tests)​ (Ruby)
+* [Rod catch returns](https://github.com/DEFRA/rod-catch-returns-frontend-tests) (Node.JS)
+* [Project Application and Funding Service](https://github.com/DEFRA/pafs-acceptance-tests) (Ruby)
+* [Waste Carriers](https://github.com/DEFRA/waste-carriers-acceptance-tests)​ (Ruby)
+* [Waste Exemptions](https://github.com/DEFRA/waste-exemptions-acceptance-tests)​ (Ruby)
+* [Waste Permits](https://github.com/DEFRA/waste-permits-acceptance-tests) (Node.JS)
+* [Water Abstraction](https://github.com/DEFRA/water-abstraction-acceptance-tests)​ (Ruby)​
