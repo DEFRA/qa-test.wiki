@@ -158,6 +158,6 @@ Your framework may allow you to pass in passwords as environment variables to yo
 
 ### Method 2: Exclude the config file from Git
 
-You can put passwords in a config gile, then set a .gitignore file in your repository to exclude your config files from commits.
+You can put passwords in a config file, then set a .gitignore file in your repository to exclude your config files from commits.
 
 Whichever method you use, speak to a colleague who has done something similar, who can advise on the best way to do this.
