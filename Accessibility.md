@@ -1,7 +1,3 @@
-This is an alternative wiki page for our accessibility content. Not all the links will work yet. For now, the [main accessibility page is here](https://github.com/DEFRA/qa-test/tree/master/accessibility).
-
-## Copy of page content
-
 All of our digital services must be accessible and inclusive to everyone who needs them.
 
 > We must research, design, develop and test according to [GOV.UK guidance](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction).
@@ -20,7 +16,7 @@ Good accessibility is not just for people with disabilities. It makes the whole 
 
 The following checklist maps a full set of tests to the Web Content Accessibility Guidelines:
 
-> [Accessibility checklist](accessibility_checklist.md)
+> [[Accessibility checklist]]
 
 Rather than testing for accessibility at the end of a project, you should always quality assure (QA) the early designs up front. While prototypes do not need to be held to the same standards as production code, look out for accessibility issues which could propagate into development.
 
@@ -29,13 +25,10 @@ A set of default acceptance criteria for development has been suggested by the c
 1. Works with keyboard only.
 2. Works with one screen reader. Check forms, headings and links as a minimum on each page.
 3. Zoom page to 200% - is content still legible?
+4. No major issues flagged in [WAVE](https://wave.webaim.org/extension/) (or similar tool).
+5. Works without CSS (Cascading Stylesheets) - does content make sense and appear in a logical order? WAVE allows you to check this easily.
 
-Then use an automated checker, such as the [WAVE extension](https://wave.webaim.org/extension/) for Chrome or Firefox, for the following:
-
-4. No major issues flagged by the tool.
-5. Works without CSS (Cascading Stylesheets) - does content make sense and appear in a logical order?
-
-(Automated checkers help to identify around 30% of accessibility issues, such as insufficient contrast or unlabelled form fields.)
+(Warning: Automated checkers such as WAVE only help to identify around 30% of accessibility issues, such as insufficient contrast or unlabelled form fields.)
 
 Once you have eliminated major accessibility issues by testing in these ways, the best insight you can get is by doing research with people who use assistive technologies.
 
