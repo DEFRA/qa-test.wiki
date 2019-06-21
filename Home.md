@@ -3,7 +3,7 @@
 ### Guides
 
 * [[Accessibility]]
-* * [[Accessibility checklist]]
+    * [[Accessibility checklist]]
 * [[GitHub]]
 
 ### Help and support
