@@ -4,6 +4,38 @@ The following tests are a simplified version of the [WebAIM checklist](https://w
 
 ## Navigation
 
+### 1. Zoom
+
+Zoom the browser to 200% and navigate through the service. Ensure the content remains readable and stays within page boundaries.
+
+Guidelines: [Resize](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)
+
+### 2. Keyboard
+
+Navigate using only a keyboard. When tabbing, check that it's obvious where the focus lies and that it's impossible to get trapped.
+
+Guidelines: [Keyboard](https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html), [No trap](https://www.w3.org/WAI/WCAG21/Understanding/no-keyboard-trap.html), [Focus order](https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html), [Focus visible](https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html)
+
+### 3. Hover and focus
+
+Check that there are no disorienting changes (such as popups or a loss of keyboard focus) without prior warning. Where hover-over content appears, ensure that the content itself can be hovered over, zoomed or dismissed, and remains visible until dismissed or no longer relevant.
+
+Guidelines: [Hover](https://www.w3.org/WAI/WCAG21/Understanding/content-on-hover-or-focus.html), [On focus](https://www.w3.org/WAI/WCAG21/Understanding/on-focus.html), [On input](https://www.w3.org/WAI/WCAG21/Understanding/on-input.html)
+
+### 4. Skiplinks
+
+Spot check pages for a "Skip to main content" link at the top (use Shift+Tab), and access it. If there is no link, check that the headings are in a logical structure.
+
+Guideline: [Bypass](https://www.w3.org/WAI/WCAG21/Understanding/bypass-blocks.html)
+
+### 5. Multiple ways
+
+Check that there are different ways to move between sections of the service, unless it's a linear process.
+
+Guideline: [Multiple ways](https://www.w3.org/WAI/WCAG21/Understanding/multiple-ways.html)
+
+## Navigation
+
 |Test|Guidelines|
 |---|---|
 |1. Zoom the browser to 200% and navigate through the service. Ensure the content remains readable and stays within page boundaries.|[Resize](https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html)|
