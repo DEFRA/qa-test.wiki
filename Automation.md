@@ -104,11 +104,17 @@ How you do this depends on your framework.  For example:
 
 ## Test repositories
 
-* [Data Returns](https://github.com/DEFRA/data-returns-acceptance-tests) (Node.JS)
-* [Flood Risk Activity Exemptions](https://github.com/DEFRA/flood-risk-acceptance-tests)​ (Ruby)
+* [Customer](https://github.com/DEFRA/defra-customer-test) (Node.JS)
+* [Data returns](https://github.com/DEFRA/data-returns-acceptance-tests) (Node.JS)
+* [Flood map for planning](https://github.com/DEFRA/fmp-tests) (Node.JS)
+* [Flood risk activity exemptions](https://github.com/DEFRA/flood-risk-acceptance-tests)​ (Ruby)
+* [Long term flood risk](https://github.com/DEFRA/ltfri-tests)
 * [Rod catch returns](https://github.com/DEFRA/rod-catch-returns-frontend-tests) (Node.JS)
-* [Project Application and Funding Service](https://github.com/DEFRA/pafs-acceptance-tests) (Ruby)
-* [Waste Carriers](https://github.com/DEFRA/waste-carriers-acceptance-tests)​ (Ruby)
-* [Waste Exemptions](https://github.com/DEFRA/waste-exemptions-acceptance-tests)​ (Ruby)
-* [Waste Permits](https://github.com/DEFRA/waste-permits-acceptance-tests) (Node.JS)
-* [Water Abstraction](https://github.com/DEFRA/water-abstraction-acceptance-tests)​ (Ruby)​
+* [Project application and funding service](https://github.com/DEFRA/pafs-acceptance-tests) (Ruby)
+* [Waste carriers](https://github.com/DEFRA/waste-carriers-acceptance-tests)​ (Ruby)
+* [Waste exemptions](https://github.com/DEFRA/waste-exemptions-acceptance-tests)​ (Ruby)
+* [Waste permits acceptance](https://github.com/DEFRA/waste-permits-acceptance-tests) (Node.JS)
+* [Waste permits integration](https://github.com/DEFRA/waste-permits-integration-tests) (Node.JS)
+* [Water abstraction](https://github.com/DEFRA/water-abstraction-acceptance-tests)​ (Ruby)​
+
+The Ruby-based tests use an in-house framework called [Quke](https://github.com/DEFRA/quke), which helps to manage dependencies so that testers can focus on the tests themselves.
