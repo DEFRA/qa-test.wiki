@@ -61,14 +61,22 @@ This doesn't overwrite any code you've already written on your machine. If you d
 
 ### Set up a new branch
 
-Go to the [repository's page on GitHub](https://github.com/DEFRA/qa-test) and create a new branch. Give it a descriptive name based on what you're planning to work on, for example, "feature/add-accessibility-page".
+Think of a descriptive name for the branch based on what you're planning to work on, for example, "feature/add-accessibility-page".
 
-You then need to switch to the branch on your machine, and ensure that the changes you make on your machine stay in sync with the changes on the same branch in Git:
+The easiest way to create a branch is:
+
+```bash
+git checkout -b "feature/add-accessibility-page"
+```
+
+When you next commit and push upstream, this will create a copy of that branch on GitHub.
+
+If you've already created the branch via GitHub, then you'll need to ensure that the changes you make on your machine stay in sync with the changes on the same branch in Git:
 
 ```bash
 git checkout -b feature/add-accessibility-page
 git pull
-git branch --set-upstream-to=origin/feature/test-all-links​
+git branch --set-upstream-to=origin/feature/add-accessibility-page
 ```
 
 The `git pull` in the middle is useful because it prompts you to do the "set upstream" step afterwards.
@@ -95,7 +103,7 @@ Some abbreviations:
 * `-A` means "all files"
 * `-a` means "all modified or deleted files"
 * `.` means "any changed files"
-* `-u` means "upstream"
+* `-u` means "upstream" - this ensures that the new branch you've created gets copied to GitHub.
 
 ### Create a pull request
 
