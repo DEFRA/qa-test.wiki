@@ -13,20 +13,20 @@ You should use one of the recommended Defra frameworks.  These are still under d
 You will need the following, as a minimum, to get started:
 
 * A willingness to learn, read, adapt and write simple code in the language of your chosen framework.
-* An off-network Mac or PC with Wi-Fi and the ability to access your test environment.
+* An off-network Mac or PC with the ability to access your test environment - you will most likely need access to our Virtual Private Network. Speak to a colleague on a similar project to find out how to access this.
 * A [[Github]]​ account, and access to https://github.com/defra .
 * Basic familiarity with the Shell (Terminal) or Command Line Interface. [List of Mac Terminal commands​](https://gist.github.com/poopsplat/7195274)
-* Browserstack access, if carrying out cross-browser testing.
-* A script editor, such as Atom for Mac, Notepad++ for PC, Sublime Text, or Visual Studio.
+* A script editor, such as [Atom](https://atom.io/), Sublime Text, or Visual Studio.
 
 ## Next steps
 
-* Do some basic Github training and set up your machine.  Wiki page: [[GitHub]]
+* Do some basic [[GitHub]] training and set up your machine to use it.
 * On a Mac, installing Homebrew makes each installation of each component much easier.
-* Install any dependencies.  These depend on the framework you're using - check the Readme in a similar repository to the one you're working from.
+* Install any dependencies. These depend on the framework you're using - check the Readme in a similar repository to the one you're working from.
 * Clone an existing repository and try and get the tests to run, using the instructions in the Readme file.
 * Adapt the repository's structure and create your own.
-* Get a colleague to review your tests as you make changes.  You do this by creating pull requests in [[GitHub]].
+* Get a colleague to review your tests as you make changes. You do this by creating pull requests in GitHub.
+* Set up [Browserstack](https://www.browserstack.com/), if carrying out cross-browser testing.
  
 ## Cucumber test structure
 
@@ -46,7 +46,7 @@ Each Given/When/Then line finds the exact text within the Step Definitions, and 
 
 For example, “Given I sign into my account” will look for the text “I sign into my account” in the step definitions.  You need to make sure that there is only one instance of this text, otherwise the tests will generate an error when run.
 
-### Step Definitions
+### Step definitions
 
 The step definition carries out the actions for each feature step.
 
@@ -61,7 +61,7 @@ The text in each step definition must exactly match the step in the feature.  Th
 
 Steps can also contain code to wait for items to appear, count the number of elements of a particular type, read data from the config file, or check that something exists.
 
-### Page Objects
+### Page objects
 
 Page objects are specific items on each page that you need to refer back to, to make the tests more easily maintainable. Page object files normally contain the following:
 
