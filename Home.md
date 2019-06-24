@@ -6,7 +6,7 @@ We work on a range of public-facing and internal services according to the [GOV.
 
 Contact us on Defra Digital or UK Government Digital Slack.
 
-We recommend that you use Chrome to access this wiki.
+We recommend that you use a browser that isn't Internet Explorer to access this wiki.
 
 ### Guides
 
