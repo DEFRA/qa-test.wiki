@@ -43,6 +43,10 @@ You should familiarise yourself with how a screen reader works to help understan
 
 [WebAIM](https://webaim.org/) is a great, neutral source on web accessibility and contains cheat sheets for the main assistive technologies.
 
+## Accessibility statements
+
+You need an accessibility statement by 23 September 2019 if you're building a new service, or making significant changes to an existing one. [Link to GOV.UK accessibility statement guidance](https://www.gov.uk/guidance/make-your-website-or-app-accessible-and-publish-an-accessibility-statement) which contains a [sample statement](https://www.gov.uk/government/publications/sample-accessibility-statement/sample-accessibility-statement-for-a-fictional-public-sector-website). Existing services undergoing minimal change need to be updated by 23 September 2020.
+
 ## Recommended reading and viewing
 
 * ["Designing for accessibility" posters](https://github.com/UKHomeOffice/posters/blob/master/accessibility/dos-donts/posters_en-UK/accessibility-posters-set.pdf): Very popular set of posters on accessibility
