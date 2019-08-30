@@ -15,6 +15,56 @@ Our programme covers several Environment Agency services regulating fishing, flo
 
 We build and test digital services according to the [GOV.UK service manual](https://www.gov.uk/service-manual). This means that we put our [users first](https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs) in everything we do, work in [agile](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working), [multidisciplinary](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working) teams and [work in the open](https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open).
 
+## Test types
+
+By the beta phase or your service, you and your team must have considered the following and raised any risks with the product manager:
+
+### Unit and API testing
+
+Maintain visibility of the unit and API test approach, and test coverage.
+
+### Exploratory testing and acceptance criteria
+
+All stories should undergo a level of manual, exploratory testing based on the perceived level of risk that needs mitigating.
+
+Define acceptance criteria up front, **before** a story is developed. By default we document this in Jira.  As a general rule, there should be at least as many negative acceptance criteria as positive ones. For example, "an admin user can trigger a renewal" is likely to mean "a standard user cannot trigger a renewal".
+
+The Ruby team has drafted a set of default acceptance criteria as part of its ways of working.
+
+### Accessibility
+
+All web functionality, whether public-facing or not, must be accessible. Our [[Accessibility]] guide and [[Accessibility checklist]] will help with this - these are based on [GOV.UK accessibility guidance](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction).
+
+### Browser and device testing
+
+Test your service on the [GOV.UK set of required browsers](https://www.gov.uk/service-manual/technology/designing-for-different-browsers-and-devices).
+
+We use a mixture of Browserstack and physical devices to do our testing.
+
+### Performance testing
+
+By default, we use JMeter for our performance testing. Any performance test should test for:
+
+* Load - can the service deal with 120% of the likely maximum load?
+* Soak - can the service deal with high load for a prolonged period without memory leakage?
+* Stress - what is the service's breaking point, and how does it recover?
+
+### Penetration testing
+
+This is a security check that your service is not susceptible to malicious attacks.
+
+### Code quality testing
+
+All development and test code should undergo regular linting to check that it meets minimum standards.
+
+### Continuous integration
+
+Where possible, build in automated tests into the deployment tool.
+
+### Usability
+
+Ensure you have sight of the team's user research - the recommendation is to be involved for [2 hours every 6 weeks](https://www.gov.uk/service-manual/user-research/how-user-research-improves-service-design).
+
 ## Automated testing
 
 ### Frameworks
@@ -25,10 +75,11 @@ If you are creating a new test suite:
 * For Ruby on Rails tests, use [Quke](https://github.com/DEFRA/quke), which is an in-house framework based on Capybara.
 * For Node.JS, use [Webdriver.io](https://webdriver.io/) for Node.JS tests.
 * Keep step definitions and page objects separate, to increase maintainability.
+* Never save passwords or user data to the test suite.
 
-Also, ideally:
+Also, we recommend:
 
-* Most suites use Cucumber and Gherkin syntax. However, if the tests can be written in a maintainable and intuitive way, this is not mandatory.
+* Use Cucumber and Gherkin syntax. However, if it's possible to write the tests in a maintainable and intuitive way without it, this is not mandatory.
 * Use feature files to call the step definitions.
 
 ### Maintainable tests
