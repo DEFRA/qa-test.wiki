@@ -75,6 +75,10 @@ Ensure you have sight of the team's user research - the recommendation is to be 
 
 Ensure that users with access needs have had the opportunity to test your service and feed back.
 
+### High availability testing
+
+With WebOps, test and monitor how the service recovers from servers being deactivated.
+
 ## Automated testing
 
 ### Frameworks
