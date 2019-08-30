@@ -15,9 +15,9 @@ Our programme covers several Environment Agency services regulating fishing, flo
 
 We build and test digital services according to the [GOV.UK service manual](https://www.gov.uk/service-manual). This means that we put our [users first](https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs) in everything we do, work in [agile](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working), [multidisciplinary](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working) teams and [work in the open](https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open).
 
-## Test types
+## Test plan
 
-By the beta phase or your service, you and your team must have considered the following and raised any risks with the product manager:
+Testing for the beta phase of a service should include the following as a minimum:
 
 ### Unit and API testing
 
@@ -27,9 +27,17 @@ Maintain visibility of the unit and API test approach, and test coverage.
 
 All stories should undergo a level of manual, exploratory testing based on the perceived level of risk that needs mitigating.
 
-Define acceptance criteria up front, **before** a story is developed. By default we document this in Jira.  As a general rule, there should be at least as many negative acceptance criteria as positive ones. For example, "an admin user can trigger a renewal" is likely to mean "a standard user cannot trigger a renewal".
+Define positive and negative acceptance criteria up front, **before** a story is developed.
 
-The Ruby team has drafted a set of default acceptance criteria as part of its ways of working.
+The Ruby team uses the following default acceptance criteria for new stories:
+* Content matches wireframe
+* Design matches prototype
+* Styles match GOV.UK
+* Accessible - meets WCAG 2.1 AA
+* Works across all supported browsers including IE11 and mobile
+* Server-side error validation exists for all fields
+* No obvious performance issues (most transactions under 1 second, avoid transactions over 10 seconds)
+* No existing functionality is regressed
 
 ### Accessibility
 
@@ -51,7 +59,7 @@ By default, we use JMeter for our performance testing. Any performance test shou
 
 ### Penetration testing
 
-This is a security check that your service is not susceptible to malicious attacks.
+Carry out a security check that your service is not susceptible to malicious attacks.
 
 ### Code quality testing
 
@@ -65,6 +73,8 @@ Where possible, build in automated tests into the deployment tool.
 
 Ensure you have sight of the team's user research - the recommendation is to be involved for [2 hours every 6 weeks](https://www.gov.uk/service-manual/user-research/how-user-research-improves-service-design).
 
+Ensure that users with access needs have had the opportunity to test your service and feed back.
+
 ## Automated testing
 
 ### Frameworks
@@ -77,7 +87,7 @@ If you are creating a new test suite:
 * Keep step definitions and page objects separate, to increase maintainability.
 * Never save passwords or user data to the test suite.
 
-Also, we recommend:
+Other recommendations:
 
 * Use Cucumber and Gherkin syntax. However, if it's possible to write the tests in a maintainable and intuitive way without it, this is not mandatory.
 * Use feature files to call the step definitions.
