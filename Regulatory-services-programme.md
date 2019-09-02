@@ -21,29 +21,9 @@ Use the sample [[Agile test plan]] as a checklist for what to include when plann
 
 ## Automated testing
 
-### Frameworks
+Across the programme, we use a mixture of Node.JS and Ruby-on-Rails based frameworks with Cucumber.
 
-If you are creating a new test suite:
+By default, we follow the Defra [[Automation]] strategy, with the following exceptions:
 
-* Use the language that the code is being developed in, so that developers can support testing.
-* For Ruby on Rails tests, use [Quke](https://github.com/DEFRA/quke), which is an in-house framework based on Capybara.
-* For Node.JS, use [Webdriver.io](https://webdriver.io/) for Node.JS tests.
-* Keep step definitions and page objects separate, to increase maintainability.
-* Never save passwords or user data to the test suite.
-
-Other recommendations:
-
-* Use Cucumber and Gherkin syntax. However, if it's possible to write the tests in a maintainable and intuitive way without it, this is not mandatory.
-* Use feature files to call the step definitions.
-
-### Maintainable tests
-
-Whenever you write tests, make it as easy as possible to hand them over to a colleague in future:
-
-* Use a README file to explain how to install the test pack any dependencies.
-* Selectively use comments to make your tests easy to understand out of context.
-* Make sure any other details on how to test are documented, so you can hand them over. For example, how to refresh data on the test environment, update environment variables or simulate emails.
-* Use a linting tool (such as Rubocop) regularly to check code syntax.
-* Ensure that the `master` branch is always shippable: all tests and linting pass.
-* Get all complex changes reviewed under a pull request.
-* Remove redundant code, comments and debugging statements.
+* The Ruby team uses [Quke](https://github.com/DEFRA/quke), which is a Ruby-on-Rails based framework based on Capybara.
+* The Water Abstraction team also uses Quke even though the service is developed in Node.JS. This was built based on the knowledge and experience of the Bristol QA team at the time. 
