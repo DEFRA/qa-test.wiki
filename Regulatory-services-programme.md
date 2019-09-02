@@ -1,4 +1,4 @@
-Our programme covers several Environment Agency services regulating fishing, flooding, waste and water. Our QA teams are all based in Bristol.
+Our programme covers several Environment Agency services regulating fishing, flooding, waste and water. Our Quality Assurance teams are based in Bristol.
 
 ## Services
 
@@ -33,7 +33,7 @@ The Ruby team uses the following default acceptance criteria for new stories:
 * Content matches wireframe
 * Design matches prototype
 * Styles match GOV.UK
-* Accessible - meets WCAG 2.1 AA
+* Accessible - meets Web Content Accessibility Guidelines v2.1 levels A and AA
 * Works across all supported browsers including IE11 and mobile
 * Server-side error validation exists for all fields
 * No obvious performance issues (most transactions under 1 second, avoid transactions over 10 seconds)
