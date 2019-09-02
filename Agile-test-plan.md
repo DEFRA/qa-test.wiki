@@ -1,6 +1,4 @@
-(Work in progress)
-
-This is a sample test plan for use on agile projects. The precise format isn't important. What is important is that you consider all angles needed to help your service meet the digital service standard and agree it with your team.
+This is a sample test plan checklist to use on agile projects. The precise format isn't important. What is important is that you consider all angles needed to help your service meet the service standard and agree it with your team.
 
 ## Acceptance criteria
 
@@ -26,7 +24,6 @@ Test your service on the [GOV.UK set of required browsers](https://www.gov.uk/se
 
 We use a mixture of Browserstack and physical devices to do our testing.
 
-
 ## Code quality testing
 
 All development and test code should undergo regular linting to check that it meets minimum standards.
@@ -39,10 +36,13 @@ Where possible, build in automated tests into the deployment tool.
 
 All stories should undergo a level of manual, exploratory testing based on the perceived level of risk that needs mitigating. This relies on the experience of the tester. If unsure how best to approach this, the speak to a QA colleague to establish an exploratory test charter.
 
-
 ## High availability testing
 
 With WebOps, test and monitor how the service recovers from servers being deactivated.
+
+## Penetration (security) testing
+
+Carry out a security check that your service is not susceptible to malicious attacks.
 
 ## Performance testing
 
@@ -51,10 +51,6 @@ By default, we use JMeter for our performance testing. Any performance test shou
 * Load - can the service deal with 120% of the likely maximum load?
 * Soak - can the service deal with high load for a prolonged period without memory leakage?
 * Stress - what is the service's breaking point, and how does it recover?
-
-## Penetration (security) testing
-
-Carry out a security check that your service is not susceptible to malicious attacks.
 
 ## Unit and API testing
 
