@@ -15,6 +15,8 @@ Our programme covers several Environment Agency services regulating fishing, flo
 
 We build and test digital services according to the [GOV.UK service manual](https://www.gov.uk/service-manual). This means that we put our [users first](https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs) in everything we do, work in [agile](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working), [multidisciplinary](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working) teams and [work in the open](https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open).
 
+Across the programme, we use Jira to manage our work. The evidence that a story or bug has undergone QA is that the story is agreed by the team's product manager and marked as Done.
+
 ## Test planning
 
 Use the sample [[Agile test plan]] as a checklist for what to include when planning testing for beta.
@@ -25,5 +27,5 @@ Across the programme, we use a mixture of Node.JS and Ruby-on-Rails based framew
 
 By default, we follow the Defra [[Automation]] strategy, with the following exceptions:
 
-* The Ruby team uses [Quke](https://github.com/DEFRA/quke), which is a Ruby-on-Rails based framework based on Capybara.
+* The Ruby team uses [Quke](https://github.com/DEFRA/quke) for its services, which is a Ruby-on-Rails based framework based on Capybara.
 * The Water Abstraction team also uses Quke even though the service is developed in Node.JS. This was built based on the knowledge and experience of the Bristol QA team at the time. 
