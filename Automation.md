@@ -1,4 +1,47 @@
-## Introduction
+This page covers the following:
+
+* How we do test automation in Defra
+* An overview of test automation in general
+
+## Test automation in Defra
+
+Our default is to create all new test suites using [Webdriver.io](https://webdriver.io/), which is based on Node.JS.
+
+There are some exceptions to this:
+
+* Where a service is developed in another language
+* Where a test suite already exists in another language or framework, and it would be a disproportionate burden to port it
+
+Contact the Quality Assurance leadership team if you feel you need to use an alternative framework.
+
+### Frameworks
+
+If you are creating a new test suite:
+
+* Use the language that the code is being developed in, so that developers can support testing.
+* For Ruby on Rails tests, use [Quke](https://github.com/DEFRA/quke), which is an in-house framework based on Capybara.
+* For Node.JS, use [Webdriver.io](https://webdriver.io/) for Node.JS tests.
+* Keep step definitions and page objects separate, to increase maintainability.
+* Never save passwords or user data to the test suite.
+
+Other recommendations:
+
+* Use Cucumber and Gherkin syntax. However, if it's possible to write the tests in a maintainable and intuitive way without it, this is not mandatory.
+* Use feature files to call the step definitions.
+
+### Maintainable tests
+
+Whenever you write tests, make it as easy as possible to hand them over to a colleague in future:
+
+* Use a README file to explain how to install the test pack any dependencies.
+* Selectively use comments to make your tests easy to understand out of context.
+* Make sure any other details on how to test are documented, so you can hand them over. For example, how to refresh data on the test environment, update environment variables or simulate emails.
+* Use a linting tool (such as Rubocop) regularly to check code syntax.
+* Ensure that the `master` branch is always shippable: all tests and linting pass.
+* Get all complex changes reviewed under a pull request.
+* Remove redundant code, comments and debugging statements.
+
+## Automation overview
 
 Test automation relies on sending commands to a web driver, to trigger actions in the browser via a tool such as Selenium.  The scope of this page currently covers browser automation,​ but other things can be automated using tools such as HP UFT.
 
@@ -8,11 +51,8 @@ Automation is not a substitute for good manual exploratory testing.  However, on
 
 ## Getting started
 
-You should use one of the recommended Defra frameworks.  These are still under discussion, so speak to team members to understand the pros and cons of each one.  There are currently frameworks for Node.JS, Ruby on Rails and Java in use.
-
 You will need the following, as a minimum, to get started:
 
-* A willingness to learn, read, adapt and write simple code in the language of your chosen framework.
 * An off-network Mac or PC with the ability to access your test environment - you will most likely need access to our Virtual Private Network. Speak to a colleague on a similar project to find out how to access this.
 * A [[Github]]​ account, and access to https://github.com/defra .
 * Basic familiarity with the Shell (Terminal) or Command Line Interface. [List of Mac Terminal commands​](https://gist.github.com/poopsplat/7195274)
@@ -21,7 +61,7 @@ You will need the following, as a minimum, to get started:
 ## Next steps
 
 * Do some basic [[GitHub]] training and set up your machine to use it.
-* On a Mac, installing Homebrew makes each installation of each component much easier.
+* On a Mac, install Homebrew to make installation of each component much easier.
 * Install any dependencies. These depend on the framework you're using - check the Readme in a similar repository to the one you're working from.
 * Clone an existing repository and try and get the tests to run, using the instructions in the Readme file.
 * Adapt the repository's structure and create your own.
