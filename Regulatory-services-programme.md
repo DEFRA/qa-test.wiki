@@ -19,65 +19,7 @@ We build and test digital services according to the [GOV.UK service manual](http
 
 Testing for the beta phase of a service should include the following as a minimum:
 
-### Unit and API testing
-
-Maintain visibility of the unit and API test approach, and test coverage.
-
-### Exploratory testing and acceptance criteria
-
-All stories should undergo a level of manual, exploratory testing based on the perceived level of risk that needs mitigating.
-
-Define positive and negative acceptance criteria up front, **before** a story is developed.
-
-The Ruby team uses the following default acceptance criteria for new stories:
-* Content matches wireframe
-* Design matches prototype
-* Styles match GOV.UK
-* Accessible - meets Web Content Accessibility Guidelines v2.1 levels A and AA
-* Works across all supported browsers including IE11 and mobile
-* Server-side error validation exists for all fields
-* No obvious performance issues (most transactions under 1 second, avoid transactions over 10 seconds)
-* No existing functionality is regressed
-
-### Accessibility
-
-All web functionality, whether public-facing or not, must be accessible. Our [[Accessibility]] guide and [[Accessibility checklist]] will help with this - these are based on [GOV.UK accessibility guidance](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction).
-
-### Browser and device testing
-
-Test your service on the [GOV.UK set of required browsers](https://www.gov.uk/service-manual/technology/designing-for-different-browsers-and-devices).
-
-We use a mixture of Browserstack and physical devices to do our testing.
-
-### Performance testing
-
-By default, we use JMeter for our performance testing. Any performance test should test for:
-
-* Load - can the service deal with 120% of the likely maximum load?
-* Soak - can the service deal with high load for a prolonged period without memory leakage?
-* Stress - what is the service's breaking point, and how does it recover?
-
-### Penetration testing
-
-Carry out a security check that your service is not susceptible to malicious attacks.
-
-### Code quality testing
-
-All development and test code should undergo regular linting to check that it meets minimum standards.
-
-### Continuous integration
-
-Where possible, build in automated tests into the deployment tool.
-
-### Usability
-
-Ensure you have sight of the team's user research - the recommendation is to be involved for [2 hours every 6 weeks](https://www.gov.uk/service-manual/user-research/how-user-research-improves-service-design).
-
-Ensure that users with access needs have had the opportunity to test your service and feed back.
-
-### High availability testing
-
-With WebOps, test and monitor how the service recovers from servers being deactivated.
+[[Agile test plan]]
 
 ## Automated testing
 
