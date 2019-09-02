@@ -1,6 +1,6 @@
 (Work in progress)
 
-This is a sample test plan for use on agile projects. The precise format isn't important. What is important is that you consider all angles needed to help your service meet the digital service standard.
+This is a sample test plan for use on agile projects. The precise format isn't important. What is important is that you consider all angles needed to help your service meet the digital service standard and agree it with your team.
 
 ## Acceptance criteria
 
@@ -26,9 +26,23 @@ Test your service on the [GOV.UK set of required browsers](https://www.gov.uk/se
 
 We use a mixture of Browserstack and physical devices to do our testing.
 
+
+## Code quality testing
+
+All development and test code should undergo regular linting to check that it meets minimum standards.
+
+## Continuous integration
+
+Where possible, build in automated tests into the deployment tool.
+
 ## Exploratory testing
 
 All stories should undergo a level of manual, exploratory testing based on the perceived level of risk that needs mitigating. This relies on the experience of the tester. If unsure how best to approach this, the speak to a QA colleague to establish an exploratory test charter.
+
+
+## High availability testing
+
+With WebOps, test and monitor how the service recovers from servers being deactivated.
 
 ## Performance testing
 
@@ -42,24 +56,12 @@ By default, we use JMeter for our performance testing. Any performance test shou
 
 Carry out a security check that your service is not susceptible to malicious attacks.
 
-### Unit and API testing
+## Unit and API testing
 
 Maintain visibility of the unit and API test approach, and test coverage.
 
-### Code quality testing
-
-All development and test code should undergo regular linting to check that it meets minimum standards.
-
-### Continuous integration
-
-Where possible, build in automated tests into the deployment tool.
-
-### Usability
+## Usability
 
 Ensure you have sight of the team's user research - the recommendation is to be involved for [2 hours every 6 weeks](https://www.gov.uk/service-manual/user-research/how-user-research-improves-service-design).
 
 Ensure that users with access needs have had the opportunity to test your service and feed back.
-
-### High availability testing
-
-With WebOps, test and monitor how the service recovers from servers being deactivated.
