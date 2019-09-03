@@ -4,20 +4,22 @@ We're a team based across England including Bristol, Reading, Warrington, Workin
 
 We work on a range of public-facing and internal services according to the [GOV.UK service manual](https://www.gov.uk/service-manual).
 
-Contact us on Defra Digital or UK Government Digital Slack.
+We test and quality assure digital services according to the [GOV.UK service manual](https://www.gov.uk/service-manual). This means that we put our [users first](https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs) in everything we do, work in [agile](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working), [multidisciplinary](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working) teams and [work in the open](https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open).
 
-This wiki is a proof of concept to see how our wiki might work on GitHub. We've sent a survey around the QA team to help get more information about what the team needs.
+Defra team members can contact us on Defra Digital Slack (#qa-test channel) or Yammer (DDTS Quality Assurance & Test Community).
+
+This wiki is a proof of concept on GitHub - we are gradually adding pages based on need.
 
 We recommend that you use a browser that isn't Internet Explorer to access this wiki (although it should still be readable).
 
 ### Guides
 
-* [[Accessibility]]
-    * [[Accessibility checklist]]
-* [[Agile test plan]]
-* [[Automation]]
-* [[GitHub]]
-* [[Regulatory services programme]]
+* [[Accessibility]] - an overview of our approach in Defra with links to government guidance
+    * [[Accessibility checklist]] - to test against Web Content Accessibility Guidelines
+* [[Agile test plan]] - a checklist of the main areas to cover on a digital service
+* [[Automation]] - the frameworks and repositories that we use
+* [[GitHub]] - the process we use to manage test repositories
+* [[Regulatory services programme]] - test repositories and frameworks specific to the programme
 
 ### Help and support
 
