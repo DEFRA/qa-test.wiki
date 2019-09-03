@@ -21,6 +21,8 @@ Across the programme, we use Jira to manage our work. The evidence that a story 
 
 Use the sample [[Agile test plan]] as a checklist for what to include when planning testing for beta.
 
+We use Jira to track our work and bugs. We use different methods including Scrum and Kanban based on what works best for each team.
+
 ## Automated testing
 
 Across the programme, we use a mixture of Node.JS and Ruby-on-Rails based frameworks with Cucumber.
