@@ -4,13 +4,11 @@ We're a team based across England including Bristol, Reading, Warrington, Workin
 
 We work on a range of public-facing and internal services according to the [GOV.UK service manual](https://www.gov.uk/service-manual).
 
-We test and quality assure digital services according to the [GOV.UK service manual](https://www.gov.uk/service-manual). This means that we put our [users first](https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs) in everything we do, work in [agile](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working), [multidisciplinary](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working) teams and [work in the open](https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open).
+We test and quality assure our digital services according to the [GOV.UK service manual](https://www.gov.uk/service-manual). This means that we put our [users first](https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs) in everything we do, work in [agile](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working), [multidisciplinary](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working) teams and [work in the open](https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open).
 
-Defra team members can contact us on Defra Digital Slack (#qa-test channel) or Yammer (DDTS Quality Assurance & Test Community).
+Defra team members can contact us on Defra Digital Slack (#qa-test channel) or Yammer (DDTS Quality Assurance & Test Community). Many of us are also on cross-government Slack.
 
-This wiki is a proof of concept on GitHub - we are gradually adding pages based on need.
-
-We recommend that you use a browser that isn't Internet Explorer to access this wiki (although it should still be readable).
+We recommend that you use a browser that isn't Internet Explorer to access this wiki - although it is still usable.
 
 ### Guides
 
