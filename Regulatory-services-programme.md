@@ -15,13 +15,11 @@ Our programme covers several Environment Agency services regulating fishing, flo
 
 We build and test digital services according to the [GOV.UK service manual](https://www.gov.uk/service-manual). This means that we put our [users first](https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs) in everything we do, work in [agile](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working), [multidisciplinary](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working) teams and [work in the open](https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open).
 
-Across the programme, we use Jira to manage our work. The evidence that a story or bug has undergone QA is that the story is agreed by the team's product manager and marked as Done.
+Across the programme, we use Jira to manage our work. The evidence that a story or bug has undergone QA is that the story is agreed by the team's product manager and marked as Done. We use different methods including Scrum and Kanban based on what works best for each team.
 
 ## Test planning
 
 Use the sample [[Agile test plan]] as a checklist for what to include when planning testing for beta.
-
-We use Jira to track our work and bugs. We use different methods including Scrum and Kanban based on what works best for each team.
 
 ## Automated testing
 
