@@ -2,9 +2,7 @@ This page covers setting up [GitHub](https://github.com) and using it for your a
 
 GitHub is a tool used to store open-source code (such as test suites) and allow people to collaborate on it.
 
-It's logical and powerful but not immediately intuitive, so this guide aims to make it easier.
-
-In short, it helps you create a copy (branch) of existing code, make changes to it, commit (save) them, push them back to GitHub, get the changes reviewed via a pull request, then merge them into the main code.
+It helps you create a copy (branch) of existing code, make changes to it, commit (save) them, push them back to GitHub, get the changes reviewed via a pull request, then merge them into the main code.
 
 Some terminology:
 * **Git** is the core version control system that you access through your command prompt.
@@ -13,13 +11,13 @@ Some terminology:
 
 ## Setup
 
-If you're new to GitHub then the [GitHub Hello World tutorial](https://guides.github.com/activities/hello-world/) is worth doing. The [Defra Digital Service Team guides](https://github.com/DEFRA/dst-guides/tree/master/github) also contain a lot of useful information.
+If you're new to GitHub then the [GitHub Hello World tutorial](https://guides.github.com/activities/hello-world/) is worth doing.
 
 You will need:
 
 * An off-network Mac or PC
 * On a Mac, it's worth installing [Homebrew](https://brew.sh/) first, to make it easier to install lots of other things.
-* A [GitHub](https://github.com/) account that meets [Defra security requirements](https://github.com/DEFRA/dst-guides/tree/master/github)
+* A [GitHub](https://github.com/) account that meets [Defra account requirements](https://github.com/DEFRA/dst-guides/tree/master/github)
 * Access to push to your repository - contact an existing member of the team.
 * A command line tool such as Terminal on Mac (built in) or [git bash](https://gitforwindows.org/) on Windows
 * A text editor such as [Atom](https://atom.io/)
