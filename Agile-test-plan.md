@@ -1,6 +1,6 @@
-This is a sample test plan checklist to use on agile projects. The precise format isn't important. What is important is that you consider all angles needed to help your service meet the service standard and agree it with your team.
+This is a sample test plan checklist to use on agile projects. The precise format isn't important. What is important is that you consider all angles needed to help your service meet the service standard, and agree it with your team.
 
-## Acceptance criteria
+## Acceptance criteria (test scenarios)
 
 Define positive and negative acceptance criteria up front, **before** a story is developed.
 
@@ -14,9 +14,11 @@ The Ruby team uses the following default acceptance criteria for new stories:
 * No obvious performance issues (most transactions under 1 second, avoid transactions over 10 seconds)
 * No existing functionality is regressed
 
+For each story, it is important to have as many negative scenarios as positive ones. For example, "an admin user can export data" implies that "a standard user cannot export data".
+
 ## Accessibility
 
-All web functionality, whether public-facing or not, must be accessible. Our [[Accessibility]] guide and [[Accessibility checklist]] will help with this - these are based on [GOV.UK accessibility guidance](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction).
+All web functionality, whether public-facing or not, must be accessible. We have an [[Accessibility]] guide and [[Accessibility checklist]], based on [GOV.UK accessibility guidance](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction).
 
 ## Browser and device testing
 
@@ -24,17 +26,25 @@ Test your service on the [GOV.UK set of required browsers](https://www.gov.uk/se
 
 We use a mixture of Browserstack and physical devices to do our testing.
 
+Speak to a colleague in the QA team if interested in automated, cross-browser testing, as we have a very limited number of licences.
+
+## Bug (defect) management
+
+By default, we use Jira to manage bugs as follows:
+* If a bug is as a direct result of a story that's currently in development, then we attach the details to that story.
+* If a bug is a regression issue then we raise a separate bug in Jira.
+
 ## Code quality testing
 
-All development and test code should undergo regular linting to check that it meets minimum standards.
+All development and test code must undergo regular linting to check that it meets minimum standards.
 
 ## Continuous integration
 
-Where possible, build in automated tests into the deployment tool.
+Where possible, build in automated tests into the deployment tool. By default we use Jenkins for this.
 
 ## Exploratory testing
 
-All stories should undergo a level of manual, exploratory testing based on the perceived level of risk that needs mitigating. This relies on the experience of the tester. If unsure how best to approach this, the speak to a QA colleague to establish an exploratory test charter.
+All stories should undergo a level of manual, exploratory testing based on the perceived level of risk that needs mitigating. This relies on the experience of the tester. If unsure how best to approach this, the speak to a QA colleague to help put together an exploratory test charter.
 
 ## High availability testing
 
