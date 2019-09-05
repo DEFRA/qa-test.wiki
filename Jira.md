@@ -24,13 +24,13 @@ The current Jira site admins are:
 
 ## Project types
 
-to do
+There are two main types of project: traditional and next-gen.
 
-## Configuring projects
+When setting up a new project, we recommend using **next-gen**. This allows project admins to customise projects, while keeping the workflow relatively simple.
 
-Projects are configured in different ways depending on their type.
+While next-gen projects have fewer customisation options than traditional ones, new features are being constantly added. [Link to Jira's next-gen backlog](https://jira.atlassian.com/browse/JSWCLOUD-17392)
 
-to do
+**Traditional** projects allow for greater customisation, but this needs to be done by a site admin. Project admins only have the ability to delete issues and manage sprints. The admin system is much more complex and entails a risk of changing things which affect all projects.
 
 ## Removing access
 
