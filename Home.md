@@ -2,9 +2,7 @@
 
 We're a team based across England including Bristol, Reading, Warrington, Workington and York.
 
-We work on a range of public-facing and internal services according to the [GOV.UK service manual](https://www.gov.uk/service-manual).
-
-We test and quality assure our digital services according to the [GOV.UK service manual](https://www.gov.uk/service-manual). This means that we put our [users first](https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs) in everything we do, work in [agile](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working), [multidisciplinary](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working) teams and [work in the open](https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open).
+We work on a range of public-facing and internal services according to the [GOV.UK service manual](https://www.gov.uk/service-manual). This means that we put our [users first](https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs) in everything we do, work in [agile](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working), [multidisciplinary](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working) teams and [work in the open](https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open).
 
 Defra team members can contact us on Defra Digital Slack (#qa-test channel) or Yammer (DDTS Quality Assurance & Test Community). Many of us are also on cross-government Slack.
 
