@@ -15,10 +15,10 @@ We recommend that you use a browser that isn't Internet Explorer to access this 
 * [[Agile test plan]] - a checklist of the main areas to cover on a digital service
 * [[Automation]] - the frameworks and repositories that we use
 * [[GitHub]] - the process we use to manage test repositories
+* [[Jira]]
 * [[Regulatory services programme]] - test repositories and frameworks specific to the programme
 
 ### Help and support
 
 * [[How to edit]]
 * [[Why GitHub]]?
-* [[Wiki to do list]]
