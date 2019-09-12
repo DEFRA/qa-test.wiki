@@ -62,6 +62,10 @@ By default, we use JMeter for our performance testing. Any performance test shou
 * Soak - can the service deal with high load for a prolonged period without memory leakage?
 * Stress - what is the service's breaking point, and how does it recover?
 
+## Pipeline testing
+
+Where possible, automated tests should be built into the team's continuous integration process, so that only code can be deployed. These can be done for functional testing as well as performance and accessibility.
+
 ## Unit and API testing
 
 Maintain visibility of the unit and API test approach, and test coverage.
