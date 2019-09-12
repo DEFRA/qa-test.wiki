@@ -1,4 +1,4 @@
-This is a sample test plan checklist to use on agile projects. The precise format isn't important. What is important is that you consider all angles needed to help your service meet the service standard, and agree it with your team.
+This is a sample test plan checklist to use on agile projects. The precise format isn't important. What is important is that you consider all angles needed to help your service meet the [service standard](https://www.gov.uk/service-manual/service-standard), and agree it with your team.
 
 ## Acceptance criteria (test scenarios)
 
@@ -12,7 +12,7 @@ The Ruby team uses the following default acceptance criteria for new stories:
 * Works across all supported browsers including IE11 and mobile
 * Server-side error validation exists for all fields
 * No obvious performance issues (most transactions under 1 second, avoid transactions over 10 seconds)
-* No existing functionality is regressed
+* No existing functionality has regressed
 
 For each story, it is important to have as many negative scenarios as positive ones. For example, "an admin user can export data" implies that "a standard user cannot export data".
 
@@ -26,7 +26,7 @@ Test your service on the [GOV.UK set of required browsers](https://www.gov.uk/se
 
 We use a mixture of Browserstack and physical devices to do our testing.
 
-Speak to a colleague in the QA team if interested in automated, cross-browser testing, as we have a very limited number of licences.
+Speak to a colleague in the QA team if interested in automated cross-browser testing, as we have a very limited number of licences.
 
 ## Bug (defect) management
 
@@ -38,9 +38,11 @@ By default, we use Jira to manage bugs as follows:
 
 All development and test code must undergo regular linting to check that it meets minimum standards.
 
-## Continuous integration
+## Continuous integration (pipeline)
 
-Where possible, build in automated tests into the deployment tool. By default we use Jenkins for this.
+Where possible, automated tests should be built into the team's continuous integration process, so that only working code can be deployed. These can be done for functional testing as well as performance and accessibility.
+
+By default we use Jenkins for continuous integration.
 
 ## Exploratory testing
 
@@ -62,9 +64,9 @@ By default, we use JMeter for our performance testing. Any performance test shou
 * Soak - can the service deal with high load for a prolonged period without memory leakage?
 * Stress - what is the service's breaking point, and how does it recover?
 
-## Pipeline testing
+## Risk management
 
-Where possible, automated tests should be built into the team's continuous integration process, so that only code can be deployed. These can be done for functional testing as well as performance and accessibility.
+Share any risks that originate from QA activity with your product manager and ensure that you have sight of the team risk register.
 
 ## Unit and API testing
 
