@@ -40,9 +40,9 @@ All development and test code must undergo regular linting to check that it meet
 
 ## Continuous integration (pipeline)
 
-Where possible, automated tests should be built into the team's continuous integration process, so that only working code can be deployed. These can be done for functional testing as well as performance and accessibility.
+By default we use Jenkins for continuous integration and to manage deployments.
 
-By default we use Jenkins for continuous integration.
+Where possible, automated tests should be built into the team's continuous integration process, so that only working code can be deployed. These can be done for functional testing as well as performance and accessibility.
 
 ## Exploratory testing
 
@@ -76,4 +76,4 @@ Maintain visibility of the unit and API test approach, and test coverage.
 
 Ensure you have sight of the team's user research - the recommendation is to be involved for [2 hours every 6 weeks](https://www.gov.uk/service-manual/user-research/how-user-research-improves-service-design).
 
-Ensure that users with access needs have had the opportunity to test your service and feed back.
+[Test your service with users with disabilities](https://www.gov.uk/service-manual/user-research/running-research-sessions-with-people-with-disabilities).
