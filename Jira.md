@@ -6,13 +6,14 @@ Fill in the access request form to request Jira or Confluence access. For securi
 
 ## Site admins
 
-The current Jira site admins are:
+The current Jira site admins (as at October 2019) are:
 
 * Helen Adams
 * Charlie Beckett
+* Peter Bowie
 * Shelly Campher
 * Ian Carroll
-* Pete Connolly
+* Stu Combrinck
 * Howard Davis
 * Helen Eden
 * Jason Griffiths
@@ -20,7 +21,12 @@ The current Jira site admins are:
 * Rachel Hammond
 * Andrew Hick
 * Danny Jones
+* Mary Storey
+* Deb Summerskill
 * David Thomas
+* Lee Ward
+* Steve White
+* Peter Wood
 
 ## Project types
 
