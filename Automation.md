@@ -37,16 +37,16 @@ Whenever you write tests, make it as easy as possible to hand them over to a col
 
 * Use a README file to explain how to install the test pack any dependencies.
 * Selectively use comments to make your tests easy to understand out of context.
-* Developer advice is to use small, repeatable helper functions to help you reuse parts of your step definitions. [Example helper functions](https://github.com/DEFRA/waste-exemptions-acceptance-tests/blob/master/features/support/validation_helpers.rb)
 * Make sure any other details on how to test are documented, so you can hand them over. For example, how to refresh data on the test environment, update environment variables or simulate emails.
 * Use a linting tool (such as Rubocop) regularly to check code syntax.
 * Ensure that the `master` branch is always shippable: all tests and linting pass.
 * Get all complex changes reviewed under a pull request.
 * Remove redundant code, comments and debugging statements.
+* Developer advice is to use small, repeatable helper functions to help you reuse parts of your step definitions. [Example helper functions](https://github.com/DEFRA/waste-exemptions-acceptance-tests/blob/master/features/support/validation_helpers.rb)
 
 ## Automation setup
 
-The frameworks we use rely on Selenium to trigger actions in a browser. The scope of this page currently covers browser automation,​ but other things can be automated using tools such as HP UFT.
+The frameworks we use rely on Selenium to trigger actions in a browser. The scope of this page currently covers browser automation,​ but other things can be automated using tools such as UFT.
 
 Most frameworks use Cucumber, using feature files in plain English, which call step definitions to be carried out on page objects.
 
@@ -106,7 +106,7 @@ element(:search_button, "#searchButton")​
 
 You'll need to identify each object uniquely as “the only element, or elements, on screen, which contain given CSS (Cascading Style Sheet) code”. Inspect the page source or use a Chrome extension such as Selector Gadget to uniquely identify each element on page. For example, you could define an element called "heading" as the only element on screen containing the CSS “.heading-large”.
  
-[More information on page objects](https://martinfowler.com/bliki/PageObject.html)
+[Good practice for page objects](https://martinfowler.com/bliki/PageObject.html)
  
 #### Config files
 
@@ -123,7 +123,7 @@ How you do this depends on your framework:
 * ​In Ruby, you add a "Rakefile" which ​you can instruct to run tests using separate config files in each browser, sequentially.
 * In Node.JS, you set a single Browserstack config file containing the configuration for all browsers.  It can run these tests in parallel.
 
-Be prepared for your test suite behaving differently in each browser.  Initially, you're likely to face more issues with the test suite (false positives), than real defects with the service.  However, by updating your tests, you'll create more resilient code that works on multiple browsers.
+Be prepared for your test suite behaving differently in each browser.  Initially, you may face more issues with the test suite (false positives), than real defects with the service.  However, by updating your tests, you'll create more resilient code that works on multiple browsers.
 
 ## Test repositories
 
