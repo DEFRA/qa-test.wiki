@@ -37,6 +37,7 @@ Whenever you write tests, make it as easy as possible to hand them over to a col
 
 * Use a README file to explain how to install the test pack any dependencies.
 * Selectively use comments to make your tests easy to understand out of context.
+* Developer advice is to use small, repeatable helper functions to help you reuse parts of your step definitions. [Example helper functions](https://github.com/DEFRA/waste-exemptions-acceptance-tests/blob/master/features/support/validation_helpers.rb)
 * Make sure any other details on how to test are documented, so you can hand them over. For example, how to refresh data on the test environment, update environment variables or simulate emails.
 * Use a linting tool (such as Rubocop) regularly to check code syntax.
 * Ensure that the `master` branch is always shippable: all tests and linting pass.
@@ -90,7 +91,7 @@ Depending on the framework, it's usually possible to parameterise the steps. For
 
 The step definition carries out the actions for each feature step. It carries them out on the unique page objects defined in separate files.
 
-Step definitions also include assertions (usually as part of the Then step) - for example, expecting that a header contains certain text:
+Step definitions also include assertions - for example, expecting that a header contains certain text:
   `expect(@my_app.welcome_page.heading).to have_text("Welcome, user@example.com")`
 
 The text in each step definition's title must exactly match the step in the feature, unless you're using parameters.
