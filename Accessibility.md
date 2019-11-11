@@ -45,7 +45,11 @@ You should familiarise yourself with how a screen reader works to help understan
 
 ## Accessibility statements
 
-You need an accessibility statement by 23 September 2019 if you're building a new service, or making significant changes to an existing one. [Link to GOV.UK accessibility statement guidance](https://www.gov.uk/guidance/make-your-website-or-app-accessible-and-publish-an-accessibility-statement) which contains a [sample statement](https://www.gov.uk/government/publications/sample-accessibility-statement/sample-accessibility-statement-for-a-fictional-public-sector-website). Existing services undergoing minimal change need to be updated by 23 September 2020.
+Since 23 September 2019, all new services or ones which are having major new features added, need an accessibility statement.
+
+[Link to GOV.UK accessibility statement guidance](https://www.gov.uk/guidance/make-your-website-or-app-accessible-and-publish-an-accessibility-statement) which contains a [sample statement](https://www.gov.uk/government/publications/sample-accessibility-statement/sample-accessibility-statement-for-a-fictional-public-sector-website).
+
+Existing services undergoing minimal change need to have an up-to-date statement by 23 September 2020.
 
 ## Recommended reading and viewing
 
