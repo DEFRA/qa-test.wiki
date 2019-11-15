@@ -51,6 +51,8 @@ Since 23 September 2019, all new services or ones which are having major new fea
 
 Existing services undergoing minimal change need to have an up-to-date statement by 23 September 2020.
 
+Defra have published accessibility statements for [Waste Exemptions](https://wasteexemptions.service.gov.uk/pages/accessibility) and [Waste Carriers](https://wastecarriersregistration.service.gov.uk/fo/pages/accessibility).
+
 ## Recommended reading and viewing
 
 * ["Designing for accessibility" posters](https://github.com/UKHomeOffice/posters/blob/master/accessibility/dos-donts/posters_en-UK/accessibility-posters-set.pdf): Very popular set of posters on accessibility
@@ -70,8 +72,9 @@ Defra colleagues have attended the following courses and found them useful:
 
 ## More links
 
+* [Colour contrast checker](https://contrast-checker.glitch.me/)
 * [What's new in WCAG 2.1](https://www.w3.org/WAI/standards-guidelines/wcag/new-in-21/)
 * [Léonie Watson's blog](https://tink.uk/) - regular insights from a web accessibility expert
-* [GOV.UK blog - testing the world's least-accessible webpage](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
+* [GOV.UK accessibility test tool comparison](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
 * [The A11y Project](https://a11yproject.com/): A community-driven effort to make web accessibility easier
 * [Randoma11y](https://www.randoma11y.com/#/?_k=olul7y): Random accessible colour palette generator
