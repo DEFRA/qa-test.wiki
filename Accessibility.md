@@ -20,7 +20,7 @@ The following checklist maps a full set of tests to the Web Content Accessibilit
 
 Rather than testing for accessibility at the end of a project, you should always quality assure (QA) the early designs up front. While prototypes do not need to be held to the same standards as production code, look out for accessibility issues which could propagate into development.
 
-A set of default acceptance criteria for development has been suggested by the cross-government accessibility community:
+We don't have time to do a full accessibility audit on every story we release. Therefore, a set of default acceptance criteria for stories in development has been suggested by the cross-government accessibility community, covering the most common tests:
 
 1. Works with keyboard only.
 2. Works with one screen reader. Check forms, headings and links as a minimum on each page.
@@ -28,7 +28,7 @@ A set of default acceptance criteria for development has been suggested by the c
 4. No major issues flagged in [WAVE](https://wave.webaim.org/extension/) (or similar tool).
 5. Works without CSS (Cascading Stylesheets) - does content make sense and appear in a logical order? WAVE allows you to check this easily.
 
-(Warning: Automated checkers such as WAVE only help to identify around 30% of accessibility issues, such as insufficient contrast or unlabelled form fields.)
+Warning: Automated checkers such as WAVE only help to identify around 30% of accessibility issues, such as insufficient contrast or unlabelled form fields.
 
 Once you have eliminated major accessibility issues by testing in these ways, the best insight you can get is by doing research with people who use assistive technologies.
 
