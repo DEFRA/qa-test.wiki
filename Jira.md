@@ -2,7 +2,9 @@ Most Defra digital services use Jira to track their work. Some services also use
 
 ## Requesting access
 
-Fill in the access request form to request Jira or Confluence access. For security, the link is not included here. Find it on the #jira-support channel on Defra Digital Slack, or contact one of the admins.
+For EU Exit projects, please contact Rachel Hammond.
+
+If you're already in Jira, go to the "Request Jira access" project in Jira and create an issue there. Alternatively, contact the #jira-support channel on Defra Digital Slack, or contact one of the admins listed here.
 
 ## Site admins
 
@@ -20,7 +22,6 @@ The current Jira site admins (as at December 2019) are:
 * Howard Davis
 * Ian Carroll
 * Jason Griffiths
-* Lee Ward
 * Peter Bowie
 * Peter Wood
 * Rachel Hammond
