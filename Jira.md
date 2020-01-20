@@ -10,7 +10,6 @@ If you're already in Jira, go to the "Request Jira access" project in Jira and c
 
 The current Jira site admins (as at January 2020) are:
 
-* Amruta Bendre
 * Andrew Hick
 * Charlie Beckett
 * Danny Jones
