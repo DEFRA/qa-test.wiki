@@ -20,6 +20,10 @@ Contact the Quality Assurance leadership team if you feel you need to use an alt
 
 If you are creating a new test suite:
 
+We have an in-house [Cucumber/webdriver.io template](https://github.com/DEFRA/defra-wdio-core) which contains the relevant packages to get you started on GOV.UK services.
+
+If you are not using this:
+
 * Use the language that the code is being developed in, so that developers can support testing.
 * For Ruby on Rails tests, use [Quke](https://github.com/DEFRA/quke), which is an in-house framework based on Capybara.
 * For Node.JS, use [Webdriver.io](https://webdriver.io/) for Node.JS tests.
