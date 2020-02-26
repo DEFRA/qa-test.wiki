@@ -4,6 +4,8 @@ We're a team based across England including Bristol, Reading, Warrington, Workin
 
 We work on a range of public-facing and internal services according to the [GOV.UK service manual](https://www.gov.uk/service-manual). This means that we put our [users first](https://www.gov.uk/service-manual/service-standard/point-1-understand-user-needs) in everything we do, work in [agile](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working), [multidisciplinary](https://www.gov.uk/service-manual/service-standard/point-7-use-agile-ways-of-working) teams and [work in the open](https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open).
 
+Our [quality assurance and test standards](https://github.com/DEFRA/software-development-standards/blob/master/standards/quality_assurance_standards.md) are stored in the software-development-standards repository. This wiki provides guidance to accompany those standards.
+
 Defra team members can contact us on Defra Digital Slack (#qa-test channel) or Yammer (DDTS Quality Assurance & Test Community). Many of us are also on cross-government Slack.
 
 We recommend that you use a browser that isn't Internet Explorer to access this wiki - although it is still usable.
@@ -12,10 +14,9 @@ We recommend that you use a browser that isn't Internet Explorer to access this 
 
 * [[Accessibility]] - an overview of our approach in Defra with links to government guidance
     * [[Accessibility checklist]] - to test against Web Content Accessibility Guidelines
-* [[Agile test plan]] - a checklist of the main areas to cover on a digital service
 * [[Automation]] - the frameworks and repositories that we use
 * [[GitHub]] - the process we use to manage test repositories
-* [[Jira]]
+* [[Jira]] - including who to contact for assistance
 * [[Regulatory services programme]] - test repositories and frameworks specific to the programme
 
 ### Help and support
