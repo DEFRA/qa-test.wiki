@@ -75,7 +75,7 @@ You will need the following, as a minimum, to get started:
  
 ### Cucumber test structure
 
-Our repositories should all follow a similar structure:
+If you are using Cucumber our repositories should all follow a similar structure:
 
 #### Features
 
@@ -134,6 +134,8 @@ Be prepared for your test suite behaving differently in each browser.  Initially
 * [Customer](https://github.com/DEFRA/defra-customer-test) (Node.JS)
 * [Data returns](https://github.com/DEFRA/data-returns-acceptance-tests) (Node.JS)
 * [Flood map for planning](https://github.com/DEFRA/fmp-tests) (Node.JS)
+* [Flood Information Service](https://github.com/DEFRA/flood-service-tests) (Node.JS)
+* [Check Flood Risk](https://github.com/DEFRA/flood-service-tests-v2) (Node.JS)
 * [Flood risk activity exemptions](https://github.com/DEFRA/flood-risk-acceptance-tests)​ (Ruby)
 * [Long term flood risk](https://github.com/DEFRA/ltfri-tests)
 * [Rod catch returns](https://github.com/DEFRA/rod-catch-returns-frontend-tests) (Node.JS)
