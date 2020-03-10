@@ -12,20 +12,12 @@ The current Jira site admins (as at January 2020) are:
 
 * Andrew Hick
 * Charlie Beckett
-* Danny Jones
+* David Thomas
 * Ellen Haggan
-* Gregory Bissett
 * Helen Adams
-* Helen Eden
 * Howard Davis
 * Ian Carroll
-* Jason Griffiths
-* Peter Bowie
-* Peter Wood
 * Rachel Hammond
-* Shelly Campher
-* Steve White
-* Stuart Combrinck
 
 ## Project types
 
