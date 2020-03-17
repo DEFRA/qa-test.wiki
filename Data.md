@@ -1,32 +1,29 @@
-(This page is under construction)
-
 We must protect our users' data on every service we work on. In practice this means:
 
 * Test using dummy or obfuscated data wherever possible
-* Only store user data on secure, supported systems
+* If not possible, mention this in your service's [Data Protection Impact Assessment (DPIA)](https://ico.org.uk/for-organisations/guide-to-data-protection/guide-to-the-general-data-protection-regulation-gdpr/accountability-and-governance/data-protection-impact-assessments/)
+* Only store user data on secure, supported systems.
 
-This page points to the relevant standards across government.
+## Cookies
+
+Explicit cookie consent is now required when you use "non-essential" cookies on public facing web sites. Analytics cookies are considered non-essential and implied consent is no longer legal. Defra are working with the Government Digital Service and Defra's data protection team on a standard pattern across the organisation. Also, a GOV.UK wide solution is being developed to standardise the process of accepting cookies.
 
 ## Links
 
-Keeping data secure
-https://www.gov.uk/service-manual/technology/securing-your-information
+[General Data Protection Regulations (GDPR)](https://ico.org.uk/for-organisations/guide-to-data-protection/guide-to-the-general-data-protection-regulation-gdpr/)
 
-API technical and data standards
-https://www.gov.uk/guidance/gds-api-technical-and-data-standards
+[GOV.UK service manual - keeping data secure](https://www.gov.uk/service-manual/technology/securing-your-information)
 
-Open standards for government
-https://www.gov.uk/government/publications/open-standards-for-government
+[GOV.UK - API technical and data standards](https://www.gov.uk/guidance/gds-api-technical-and-data-standards)
 
-Data registers
-https://www.registers.service.gov.uk/registers
+[GOV.UK - open standards for government](https://www.gov.uk/government/publications/open-standards-for-government)
 
-## Things to think about
+[Government data registers](https://www.registers.service.gov.uk/registers)
 
-Data formats
-GDPR 
-Retention and usage
-Database integrity - (referential integrity is preferred)
-Backup and recovery (ops)
-Encryption
-Obfuscation if porting to test
+## Other things to think about
+
+* Data formats
+* Retention and usage
+* Database integrity - (referential integrity is preferred)
+* Backup and recovery (ops)
+* Encryption
