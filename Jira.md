@@ -17,6 +17,7 @@ The current Jira site admins (as at March 2020) are:
 * Helen Adams
 * Howard Davis
 * Ian Carroll
+* Jason Griffiths
 * Rachel Hammond
 
 ## Project types
