@@ -27,7 +27,7 @@ It allows you to record test steps, edit each request, and then execute the test
 brew install jmeter
 ```
 
-Make a note of the install location. If using Homebrew on a Mac, it will be in the following hidden folder. The shortcut to view hidden files in Finder is `Cmd Shift .` :
+JMeter will be installed in the following hidden folder. The shortcut to view hidden files in Finder is `Cmd Shift .` :
 
 ```zsh
 Macintosh HD/usr/local/Cellar/jmeter
@@ -43,16 +43,10 @@ Your test plan will need to include several standard elements which need to be s
 
 |Action|Details|
 |-----|-----|
-|Add thread group|`Right click Test Plan > Add > Threads > Thread Group`<br>This tells JMeter how many users send how many requests over time.  For example, 5 users starting 1 second apart, running twice.|
-
-Add HTTP Request Defaults
-Thread Group > Add > Config Element > HTTP Request Defaults
-Defines the default properties for the tasks that the users will perform.  Should work out of the box.
-
-Set initial web server to jmeter.apache.org .
-Add cookie handler
-Thread Group > Add > Config Element > HTTP Cookie Handler
-Required.  Ensures that the tests can support cookies.  Should work out of the box.
+|Add a thread group|`Right click Test Plan > Add > Threads > Thread Group`<br>This tells JMeter how many users send how many requests over time.  For example, 5 users starting 1 second apart, running twice.|
+|Add HTTP Request Defaults|`Right click Thread Group > Add > Config Element > HTTP Request Defaults`<br>
+This defines the default properties for each request so that they don't have to be repeated in each test step. Under the HTTP Request, enter the root URL for your test environment.|
+|Add a cookie handler|`Right click Thread Group > Add > Config Element > HTTP Cookie Handler`<br>Required so that the tests can support cookies. This should work out of the box with no changes.|
 Add HTTP Request
 Thread Group > Add > Sampler > HTTP Request.
 Rename and set path to the required URL.  (Home page is just /)
