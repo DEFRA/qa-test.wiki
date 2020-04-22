@@ -3,7 +3,7 @@ A web product or Digital Service can behave differently based upon the environme
 The GDS  [service standard includes compatibility testing](https://www.gov.uk/service-manual/technology/designing-for-different-browsers-and-devices) as part of the core principles
 
 ## BrowserStack
-[Browserstack] (https://www.browserstack.com/) is the main stalwart in the Digital Engineer arsenal in DEFRA.  It provides access to real devices rather than rely on emulation.  The product has four main offerings.
+[Browserstack](https://www.browserstack.com/) is the main stalwart in the Digital Engineer arsenal in DEFRA.  It provides access to real devices rather than rely on emulation.  The product has four main offerings.
 
 BrowserTesting (Live) - The ability to run tests against different devices and browsers
 BrowserTesting (Automate) - The ability to run automated testings through CI platforms such as Jenkins/ADO.
@@ -13,4 +13,4 @@ MobileAppTesting (Automate) - The ability to run testing in an automated environ
 [Browserstack offer guidance for integration](https://www.browserstack.com/guide) with other tools such as Selenium.
 
 ## WebDriver IO
-[WebDriverIO] (https://webdriver.io/) is a mature Javascript Automation Framework.  The product is used across the DEFRA estate with [DEFRA WDIO Core code] (https://github.com/DEFRA/defra-wdio-core) available on GitHub. 
+[WebDriverIO](https://webdriver.io/) is a mature Javascript Automation Framework.  The product is used across the DEFRA estate with [DEFRA WDIO Core code](https://github.com/DEFRA/defra-wdio-core) available on GitHub. 
