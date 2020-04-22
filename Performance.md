@@ -53,9 +53,11 @@ Remember to save the whole test plan regularly in case JMeter crashes. This will
 |Add HTTP Request Defaults|`Right click Thread Group > Add > Config Element > HTTP Request Defaults`<br>This defines the default properties for each request so that they don't have to be repeated in each test step. Under the HTTP Request, enter the root URL for your test environment.|
 |Add a cookie handler|`Right click Thread Group > Add > Config Element > HTTP Cookie Handler`<br>Required so that the tests can support cookies. This should work out of the box with no changes.|
 |Add a transaction controller|`Thread Group > Add > Logic Controller > Transaction Controller, clicking generate parent sample`<br>This is the "folder" where your recorded tests will be stored.|
-|Configure JMeter to record tests|
-`Right click Test Plan> Add > Non test elements > HTTP(S) Script Recorder.`<br>Choose a port number which you're not already using on a local test environment. 8000 is often good.<br>Set the Target Controller as the transaction controller created above.|
+|Configure JMeter to record tests|`Right click Test Plan> Add > Non test elements > HTTP(S) Script Recorder.`<br>Choose a port number which you're not already using on a local test environment. 8000 is often good.<br>Set the Target Controller as the transaction controller created above.|
 
+By this stage, your test suite should look something like this:
+
+![JMeter test plan tree](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-test-plan.png)
 
 ## Configure test outputs
 
