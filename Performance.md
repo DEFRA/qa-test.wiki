@@ -1,6 +1,6 @@
 This page covers setting up and running performance testing using JMeter.
 
-JMeter is open-source software and works by simulating high volumes of http requests (usually GET and POST requests) to a web server, and provides a way to view the outputs.
+JMeter is open-source software and works by simulating high volumes of HTTP (Hypertext Transfer Protocol) requests (usually POST requests) to a web server, and provides a way to view the outputs.
 
 It allows you to record test steps, edit each request, and then execute the test using a given number of threads (users).
 
@@ -39,7 +39,7 @@ Macintosh HD/usr/local/Cellar/jmeter
 
 It is also worth installing plugins to give you more options to run JMeter tests and view reports. Follow the instructions on [JMeter Plugins](https://jmeter-plugins.org/install/Install/) to do this.
 
-To run JMeter, simply type `jmeter` from any folder in Terminal.
+To start JMeter, type `jmeter` from any folder in Terminal.
 
 ## Create a standard test plan
 
