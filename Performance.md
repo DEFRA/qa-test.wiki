@@ -48,14 +48,14 @@ Remember to save the whole test plan regularly in case JMeter crashes. This will
 
 |Action|Details|
 |-----|-----|
-|Add a thread group|`Right click Test Plan > Add > Threads > Thread Group`<br>This tells JMeter how many users send how many requests over time.  For example, 5 users starting 1 second apart, running twice.|
-|Add HTTP Request Defaults|`Right click Thread Group > Add > Config Element > HTTP Request Defaults`<br>This defines the default properties for each request so that they don't have to be repeated in each test step. Under the HTTP Request, enter the root URL for your test environment.|
-|Add a cookie handler|`Right click Thread Group > Add > Config Element > HTTP Cookie Handler`<br>Required so that the tests can support cookies. This should work out of the box with no changes.|
-|Add a transaction controller|`Thread Group > Add > Logic Controller > Transaction Controller, clicking generate parent sample`<br>This is the "folder" where your recorded tests will be stored.|
-|Configure JMeter to record tests|`Right click Test Plan> Add > Non test elements > HTTP(S) Script Recorder.`<br>Choose a port number which you're not already using on a local test environment. 8000 is often good.<br>Set the Target Controller as the transaction controller created above.|
-|Add a results tree|`Right click Thread Group > Add > Listener > View Results Tree`<br>This shows your test outputs (pass/fail) and captures the HTTP request and response for each step, including an HTML view. You'll use this later if you need to share data between steps.|
+|Add a thread group|`Right click Test Plan > Add > Threads > Thread Group`<br><br>This tells JMeter how many users send how many requests over time.  For example, 5 users starting 1 second apart, running twice.|
+|Add HTTP Request Defaults|`Right click Thread Group > Add > Config Element > HTTP Request Defaults`<br><br>This defines the default properties for each request so that they don't have to be repeated in each test step. Under the HTTP Request, enter the root URL for your test environment.|
+|Add a cookie handler|`Right click Thread Group > Add > Config Element > HTTP Cookie Handler`<br><br>Required so that the tests can support cookies. This should work out of the box with no changes.|
+|Add a transaction controller|`Thread Group > Add > Logic Controller > Transaction Controller, clicking generate parent sample`<br><br>This is the "folder" where your recorded tests will be stored.|
+|Configure JMeter to record tests|`Right click Test Plan> Add > Non test elements > HTTP(S) Script Recorder.`<br><br>Choose a port number which you're not already using on a local test environment. 8000 is often good.<br>Set the Target Controller as the transaction controller created above.|
+|Add a results tree|`Right click Thread Group > Add > Listener > View Results Tree`<br><br>This shows your test outputs (pass/fail) and captures the HTTP request and response for each step, including an HTML view. You'll use this later if you need to share data between steps.|
 
-By this stage, your test plan should hopefully look something like this:
+At this stage, your test plan should hopefully look something like this:
 
 ![JMeter test plan tree](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-test-plan.png)
 
@@ -156,4 +156,4 @@ jmeter -n -t poc.jmx -l poc-results.jmx -e -o [path for results?]
 
 ## Add graphs
 
-
+## Review the results
