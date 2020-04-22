@@ -119,6 +119,8 @@ The first time you try to run a test that you've recorded, it will usually fail.
 
 You may need to read a token from one step and pass it into subsequent steps. This often varies by service, so speak to a colleague to discuss how to get round this, or Google "pass jmeter token"
 
+[Advice on adding dynamic URLs](https://mobiarch.wordpress.com/2013/09/04/stress-testing-dynamic-pages-using-jmeter/)
+
 ## Add assertions
 
 While the intent of a performance test is not to test functionality, it is useful to add a **small** number of assertions into a performance test to ensure that it is on the right track. For example, this might be a check that you can see the text "Registration complete" at the end of a journey, and perhaps a check mid-way through.
