@@ -6,8 +6,9 @@ The GDS  [service standard includes compatibility testing](https://www.gov.uk/se
 ## Javascript Automation Frameworks
 A number of automation frameworks are available for Javascript. 
 
-###  WebDriver IO (Free)
+###  WebDriverIO
 [WebDriverIO](https://webdriver.io/) is a mature, free, Javascript Automation Framework.  The product is used across the DEFRA estate with [DEFRA WDIO Core code](https://github.com/DEFRA/defra-wdio-core) available on GitHub. 
+
 
 ### Cypress
 [Cypress](https://www.cypress.io/) is another free Javascript Automation Framework.  Although it hasn't been out as long as WDIO, the product is highly effective at web testing.  The downside of the use of the product is the lack of cross browser compatibility testing but the authors feel that this is becoming less of a problem.  Cypress is currently in the [adopt category of the ThoughtWorks radar](https://www.thoughtworks.com/radar/tools/cypress) indicative of the view of the test industry for this product.
