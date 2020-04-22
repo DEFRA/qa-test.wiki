@@ -167,6 +167,10 @@ JMeter tests are stored in a private repository. Contact another member of the t
 
 Once the test suite is working locally, it should be run from a dedicated performance test server, to more accurately simulate external input.
 
+These tests are triggered from Jenkins and call the test from the GitHub repository containing the .jmx file.
+
+The easiest way to set this up is to follow an existing example - speak to another team member.
+
 ## Review the results
 
 Once the tests have finished running, you can open your test plan in the JMeter GUI and add any graphs to help you visualise the results. Under the graph you've chosen, load data from the test results file. This will have a .jtl extension.
