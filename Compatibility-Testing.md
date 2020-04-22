@@ -1,6 +1,6 @@
 A web product or Digital Service can behave differently based upon the environment in which they are used.  Although the move from Microsoft to use Chromium for their latest release of Edge, the test community still need to evidence that there are no functional or visual defects arising from the context that web systems operate in.
 
-The GDS  [service standard includes compatibility testing](https://www.gov.uk/service-manual/technology/designing-for-different-browsers-and-devices)as part of the core principles
+The GDS  [service standard includes compatibility testing](https://www.gov.uk/service-manual/technology/designing-for-different-browsers-and-devices) as part of the core principles
 
 ## BrowserStack
 Browserstack is the main stalwart in the Digital Engineer arsenal in DEFRA.  It provides access to real devices rather than rely on emulation.  The product has four main offerings.
