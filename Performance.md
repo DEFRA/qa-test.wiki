@@ -54,28 +54,30 @@ Remember to save the whole test plan regularly in case JMeter crashes. This will
 |Add a cookie handler|`Right click Thread Group > Add > Config Element > HTTP Cookie Handler`<br>Required so that the tests can support cookies. This should work out of the box with no changes.|
 |Add a transaction controller|`Thread Group > Add > Logic Controller > Transaction Controller, clicking generate parent sample`<br>This is the "folder" where your recorded tests will be stored.|
 |Configure JMeter to record tests|`Right click Test Plan> Add > Non test elements > HTTP(S) Script Recorder.`<br>Choose a port number which you're not already using on a local test environment. 8000 is often good.<br>Set the Target Controller as the transaction controller created above.|
+|Add a results tree|`Right click Thread Group > Add > Listener > View Results Tree`<br>This shows your test outputs (pass/fail) and captures the HTTP request and response for each step, including an HTML view. You'll use this later if you need to share data between steps.|
 
-By this stage, your test suite should look something like this:
+By this stage, your test plan should hopefully look something like this:
 
 ![JMeter test plan tree](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-test-plan.png)
 
-## Configure test outputs
-
-Add ‘view results tree’ listener
-Thread Group > Add > Listener > View Results Tree
-
-(If it fails, try saving your work and restarting JMeter).
-
 ## Configure Firefox to record tests
 
-Mac: Firefox > preferences > general > Network Proxy > settings > manual proxy config > HTTP proxy 127.0.0.1, port 8000 (or any available, link suggests 9001), select for all protocols
-Enables the browser (Firefox) to use proxy settings.
+### Set the proxy
 
-I’ve tried using FoxyProxy instead but can’t get it working. But setting it manually works.
-? Get Firefox to view the certificate
-If facing trouble with the certificate, check that the ports match between Firefox and JMeter, then install the certificate from the JMeter /bin folder - it will be called something like ApacheJMeterTemporaryRootCA.crt
-http://jmeter.apache.org/usermanual/component_reference.html#install_cert 
+To record tests, you'll need to configure a proxy in Firefox through which requests and responses can be read by JMeter.
 
+On Firefox, go to preferences > general > network settings and set:
+
+* HTTP proxy 127.0.0.1
+* Port 8000 (or whichever one you chose for the HTTP Test Script Recorder), including for HTTPS.
+
+There is a tool called FoxyProxy which allows for quick proxy switching, but I haven't been able to get this working.
+
+### Trust the JMeter certificate
+
+For Firefox to allow you to record tests, you need to trust the certificate issued by JMeter. In the JMeter recorder, click Start and you'll see a window giving details of the certificate. This will be stored in JMeter's install directory, under `/bin`.
+
+You'll need Firefox to trust the Apache certificate authority. [Certificate instructions](https://jmeter.apache.org/usermanual/component_reference.html#install_cert)
 
 
 Record page items
@@ -94,3 +96,7 @@ Run test
 In GUI mode, use play button.  Only use for debugging.
 
 jmeter -n -t poc.jmx -l poc-results.jmx -e -o [path for results?]
+
+## Add graphs
+
+
