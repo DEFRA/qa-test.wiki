@@ -16,12 +16,13 @@ The product also benefits from a free training course in [Pluralsight](https://w
 
 
 ### NightWatch
-Insert a more animated digger here.
+Insert animated digger here.
 
 ### Protractor
 Insert an even more animated digger here.
 
 ### Cucumber JS
+Insert picture of Emmett here
 
 ## Integrated Test Environments
 
