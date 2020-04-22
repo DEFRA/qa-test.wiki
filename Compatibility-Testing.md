@@ -12,10 +12,31 @@ MobileAppTesting (Automate) - The ability to run testing in an automated environ
 
 [Browserstack offer guidance for integration](https://www.browserstack.com/guide) with other tools such as Selenium.
 
-## WebDriver IO
+## Javascript Automation Frameworks
+
+###  WebDriver IO
 [WebDriverIO](https://webdriver.io/) is a mature Javascript Automation Framework.  The product is used across the DEFRA estate with [DEFRA WDIO Core code](https://github.com/DEFRA/defra-wdio-core) available on GitHub. 
 
-## Cypress
+### Cypress
 [Cypress](https://www.cypress.io/) is another Javascript Automation Framework.  Although it hasn't been out as long as WDIO, the product is highly effective at web testing.  The downside of the use of the product is the lack of cross browser compatibility testing but the authors feel that this is becoming less of a problem.  Cypress is currently in the [adopt category of the ThoughtWorks radar](https://www.thoughtworks.com/radar/tools/cypress) indicative of the view of the test industry for this product.
 
 The product also benefits from a free training course in [Pluralsight](https://www.pluralsight.com/courses/codemash-session-01) as well as [formal training through Safebear](https://safebear.co.uk/mat) as part of training in several automation tools.
+
+
+
+### NightWatch
+Insert a more animated digger here.
+
+### Protractor
+Insert an even more animated digger here.
+
+### Cucumber JS
+
+## Integrated Test Environments
+
+## Katalon
+Insert animated digger here.
+
+## Selenium IDE
+Insert animated digger here.
+
