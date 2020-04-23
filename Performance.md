@@ -117,25 +117,11 @@ The first time you try to run a test that you've recorded, it will usually fail.
 
 You may need to read a dynamically-generated token, which changes on every test run, from one step and pass it into subsequent steps.
 
-While the exact process varies by service, the process usually follows this pattern:
+While the exact process varies by service, the process usually follows a similar pattern. Here are two examples of passing a token through a journey:
 
-1. Looking at the results tree, find the first step which introduces a new token. For example, something that gets included in every URL when running through a user journey.
-2. Add a regular expression extractor to the end of this step, and save the data to a variable. For example:
+### Passing a token from the HTML
 
-* One URL includes a token (ABCDEF) and has path: /application/ABCDEF/check-your-answers
-* The next URL includes the same token and has path: /application/ABCDEF/declaration
-* In the regular expression extractor, select URL and search for /application/(.*)/check-your-answers
-* This saves what's in (.*) as a variable whose name you can select, such as `url_token`
-
-3. In the next POST request, set the URL as /application/${url_token}/declaration
-
-[Advice on adding dynamic URLs](https://mobiarch.wordpress.com/2013/09/04/stress-testing-dynamic-pages-using-jmeter/)
-
-Here are two examples of passing a token through a journey.
-
-### Getting a token from the HTML
-
-Sometimes, a token will appear in the first POST request and will need to be passed through the journey.
+Sometimes, a token will appear in the first POST request and will need to be passed through the journey in all subsequent POST requests.
 
 1. Run the tests once and go to the results tree.
 
@@ -153,6 +139,22 @@ Sometimes, a token will appear in the first POST request and will need to be pas
 If done correctly and you've captured all the tokens, this step should pass when you next run the test.
 
 If not then re-run the test and look at the response. If you see an error such as "422 unprocessable entity" then this could mean that there is another token, or you've captured the current one incorrectly.
+
+### Passing a token through a URL
+
+Sometimes a token generated at the start of a journey will be included in the URL and need to be included in all subsequent URLs.
+
+1. Looking at the results tree, find the first step which introduces a new token. For example, something that gets included in every URL when running through a user journey.
+2. Add a regular expression extractor to the end of this step, and save the data to a variable. For example:
+
+* One URL includes a token (ABCDEF) and has path: /application/ABCDEF/check-your-answers
+* The next URL includes the same token and has path: /application/ABCDEF/declaration
+* In the regular expression extractor, select URL and search for /application/(.*)/check-your-answers
+* This saves what's in (.*) as a variable whose name you can select, such as `url_token`
+
+3. In the next POST request, set the URL as /application/${url_token}/declaration
+
+[Advice on adding dynamic URLs](https://mobiarch.wordpress.com/2013/09/04/stress-testing-dynamic-pages-using-jmeter/)
 
 ## Add assertions
 
