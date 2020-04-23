@@ -16,7 +16,6 @@ Contents:
 * [Install JMeter](https://github.com/DEFRA/qa-test/wiki/Performance#install-jmeter)
 * [Create a standard test plan](https://github.com/DEFRA/qa-test/wiki/Performance#create-a-standard-test-plan)
 * [Configure Firefox to record tests](https://github.com/DEFRA/qa-test/wiki/Performance#configure-firefox-to-record-tests)
-* [Trust the JMeter certificate](https://github.com/DEFRA/qa-test/wiki/Performance#trust-the-jmeter-certificate)
 * [Set up your test environment](https://github.com/DEFRA/qa-test/wiki/Performance#set-up-your-test-environment)
 * [Record a test](https://github.com/DEFRA/qa-test/wiki/Performance#record-a-test)
 * [Delete the items you don't want](https://github.com/DEFRA/qa-test/wiki/Performance#delete-the-items-you-dont-want)
@@ -237,6 +236,7 @@ Take care not to open more graphs than you need at once, as they can cause JMete
 
 ## Pitfalls
 
+* If the versions of JMeter you use to write and run the tests are significantly different, they may not work. Try to use the same version where possible, or at least the same major version (such as version 5.x.x)
 * On older versions of JMeter, there is an icon of a floppy disk with a pencil on it. DO NOT CLICK THIS. It can overwrite your test suite with a single element from it, making you lose your work.
 * Test reports will not be generated if there are output files from a previous run in the output folders. Make sure that all required folders exist, but are empty, before running a test.
 * HTML reports don't work in IE11. Use Firefox instead.
