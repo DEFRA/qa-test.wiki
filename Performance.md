@@ -10,7 +10,7 @@ While there is plenty of documentation on the web, this page intends to show wha
 
 [JMeter user manual](https://jmeter.apache.org/usermanual/)
 
-Contents:
+## Contents
 
 * [What you'll need](https://github.com/DEFRA/qa-test/wiki/Performance#what-youll-need)
 * [Install JMeter](https://github.com/DEFRA/qa-test/wiki/Performance#install-jmeter)
