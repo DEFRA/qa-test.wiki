@@ -240,4 +240,4 @@ Take care not to open more graphs than you need at once, as they can cause JMete
 * On older versions of JMeter, there is an icon of a floppy disk with a pencil on it. DO NOT CLICK THIS. It can overwrite your test suite with a single element from it, making you lose your work.
 * Test reports will not be generated if there are output files from a previous run in the output folders. Make sure that all required folders exist, but are empty, before running a test.
 * HTML reports don't work in IE11. Use Firefox instead.
-* Variables cannot be redefined during execution. [More advice on variables](https://jmeter.apache.org/usermanual/test_plan.html#properties)
+* Variables cannot be redefined during execution. [More advice on variables](https://jmeter.apache.org/usermanual/test_plan.html#properties). If you want to change a parameter during execution, you can add a "User Parameter" preprocessor to the appropriate step instead.
