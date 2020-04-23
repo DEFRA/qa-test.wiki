@@ -23,7 +23,7 @@ While there is plenty of documentation on the web, this page intends to show wha
 ## Install JMeter
 
 * Ensure that the version of JMeter on the server you'll be executing from, and the version you're writing the tests on, will be compatible.
-* On a Mac, we recommend using [Homebrew](https://brew.sh/) to make it easier to install things. The rest of this section assumes you've installed it.
+* On a Mac, we recommend using [Homebrew](https://brew.sh/) to make it easier to install things. The rest of this section assumes you're using it.
 
 In Terminal, type:
 
@@ -70,8 +70,9 @@ To record tests, you'll need to configure a proxy in Firefox through which reque
 
 On Firefox, go to preferences > general > network settings and set:
 
-* HTTP proxy 127.0.0.1
-* Port 8000 (or whichever one you chose for the HTTP Test Script Recorder), including for HTTPS.
+* HTTP proxy: 127.0.0.1 (this represents your local machine)
+* Port: 8000 (or whichever one you chose for the HTTP Test Script Recorder)
+* Tick the option to allow HTTPS.
 
 There is a tool called FoxyProxy which allows for quick proxy switching, but I haven't been able to get this working.
 
@@ -168,7 +169,7 @@ Do this by adding a Response Assertion under the step you want to check.
 
 ## Run a test from the command line
 
-Once you're happy that the test will run using a small number of users, the next step is to trigger the test from the Command Line Interface (CLI mode). [Explanation of terms used in CLI mode](https://jmeter.apache.org/usermanual/get-started.html#non-gui)
+Once you're happy that the test will run reliably using a small number of users, the next step is to trigger the test from the Command Line Interface (CLI mode). [Explanation of terms used in CLI mode](https://jmeter.apache.org/usermanual/get-started.html#non-gui)
 
 In Terminal, navigate to (JMeter version)/bin and enter the following. This assumes that the tests are stored in a folder called Tests which is two folders up from the JMeter /bin folder, but your configuration may be different.
 
