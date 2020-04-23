@@ -10,6 +10,24 @@ While there is plenty of documentation on the web, this page intends to show wha
 
 [JMeter user manual](https://jmeter.apache.org/usermanual/)
 
+Contents:
+
+* [What you'll need](https://github.com/DEFRA/qa-test/wiki/Performance#what-youll-need)
+* [Install JMeter](https://github.com/DEFRA/qa-test/wiki/Performance#install-jmeter)
+* [Create a standard test plan](https://github.com/DEFRA/qa-test/wiki/Performance#create-a-standard-test-plan)
+* [Configure Firefox to record tests](https://github.com/DEFRA/qa-test/wiki/Performance#configure-firefox-to-record-tests)
+* [Trust the JMeter certificate](https://github.com/DEFRA/qa-test/wiki/Performance#trust-the-jmeter-certificate)
+* [Set up your test environment](https://github.com/DEFRA/qa-test/wiki/Performance#set-up-your-test-environment)
+* [Record a test](https://github.com/DEFRA/qa-test/wiki/Performance#record-a-test)
+* [Delete the items you don't want](https://github.com/DEFRA/qa-test/wiki/Performance#delete-the-items-you-dont-want)
+* [Make the tests repeatable](https://github.com/DEFRA/qa-test/wiki/Performance#make-the-tests-repeatable)
+* [Add assertions](https://github.com/DEFRA/qa-test/wiki/Performance#add-assertions)
+* [Run a test from the command line](https://github.com/DEFRA/qa-test/wiki/Performance#run-a-test-from-the-command-line)
+* [Upload the tests to GitHub](https://github.com/DEFRA/qa-test/wiki/Performance#upload-the-tests-to-github)
+* [Run the tests from Jenkins](https://github.com/DEFRA/qa-test/wiki/Performance#run-the-tests-from-jenkins)
+* [Review the results](https://github.com/DEFRA/qa-test/wiki/Performance#review-the-results)
+* [Pitfalls](https://github.com/DEFRA/qa-test/wiki/Performance#pitfalls)
+
 ## What you'll need
 
 * An off-network machine. This guide assumes you're using a Mac, but most of the guidance is the same for a PC.
