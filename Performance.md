@@ -145,14 +145,18 @@ If not then re-run the test and look at the response. If you see an error such a
 Sometimes a token generated at the start of a journey will be included in the URL and need to be included in all subsequent URLs.
 
 1. Looking at the results tree, find the first step which introduces a new token. For example, something that gets included in every URL when running through a user journey.
+
 2. Add a regular expression extractor to the end of this step, and save the data to a variable. For example:
 
-* One URL includes a token (ABCDEF) and has path: /application/ABCDEF/check-your-answers
-* The next URL includes the same token and has path: /application/ABCDEF/declaration
-* In the regular expression extractor, select URL and search for /application/(.*)/check-your-answers
+* One URL includes a token ABCDEF and has path: /fo/ABCDEF/start
+* The next URL includes the same token and has path: /fo/ABCDEF/location
+* In the regular expression extractor, select URL and search for /fo/(.*) to capture the URL
 * This saves what's in (.*) as a variable whose name you can select, such as `url_token`
 
-3. In the next POST request, set the URL as /application/${url_token}/declaration
+![Setting a regular expression to capture a URL token](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-url-regex.png)
+
+3. In the next POST request, set the URL as /fo/${url_token}/location:
+![Using the token in a URL in JMeter](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-url-usage.png)
 
 [Advice on adding dynamic URLs](https://mobiarch.wordpress.com/2013/09/04/stress-testing-dynamic-pages-using-jmeter/)
 
