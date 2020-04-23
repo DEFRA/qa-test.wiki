@@ -131,6 +131,29 @@ While the exact process varies by service, the process usually follows this patt
 
 [Advice on adding dynamic URLs](https://mobiarch.wordpress.com/2013/09/04/stress-testing-dynamic-pages-using-jmeter/)
 
+Here are two examples of passing a token through a journey.
+
+### Getting a token from the HTML
+
+Sometimes, a token will appear in the first POST request and will need to be passed through the journey.
+
+1. Run the tests once and go to the results tree.
+
+2. Find the first step where a token appears in the HTML.
+
+3. Use trial and error to find a regular expression (regex) which matches the HTML containing the token, for example, `_token" value="(.*)"`. The expression `(.*)` means any number of any characters, and represents the gap which contains the token:
+![Searching for token value using a regular expression](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-token-regex.png)
+
+4. Under the same test step that was viewed in the results tree, add a Regular Expression Extractor. Include the regex you used in the last step and set the variable name to match the name of the token, for example, `example_token`. Under template, set `$1$`. The other values are optional:
+![Setting the extracted token as a variable in JMeter](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-token-variable.png)
+
+5. Under the next step that contains a POST request with parameters, call the variable you created from the last step in the format `${example_token}`:
+![Calling the token variable in the next step's parameters](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-token-usage.png)
+
+If done correctly and you've captured all the tokens, this step should pass when you next run the test.
+
+If not then re-run the test and look at the response. If you see an error such as "422 unprocessable entity" then this could mean that there is another token, or you've captured the current one incorrectly.
+
 ## Add assertions
 
 While the intent of a performance test is not to test functionality, it is useful to add a **small** number of assertions into a performance test to ensure that it is on the right track. For example, this might be a check that you can see the text "Registration complete" at the end of a journey, and perhaps a check mid-way through.
