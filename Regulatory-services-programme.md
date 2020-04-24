@@ -9,7 +9,7 @@ Our programme covers several Environment Agency services regulating fishing, flo
 |Waste carriers|Andrew Hick|[WCR tests (Ruby)](https://github.com/DEFRA/waste-carriers-acceptance-tests)|[Waste carriers info](https://github.com/DEFRA/ruby-services-team/tree/master/services/wcr)|
 |Waste exemptions|Andrew Hick|[WEX tests (Ruby)](https://github.com/DEFRA/waste-exemptions-acceptance-tests)|[Waste exemptions info](https://github.com/DEFRA/ruby-services-team/tree/master/services/wex)|
 |Waste permits|Amruta Bendre|[WP acceptance tests (Node.JS)](https://github.com/DEFRA/waste-permits-acceptance-tests), [WP integration tests (Node.JS)](https://github.com/DEFRA/waste-permits-integration-tests)||
-|Water abstraction|Fayaz Mohammed|[WAB tests (Ruby)](https://github.com/DEFRA/water-abstraction-acceptance-tests)||
+|Water abstraction|Harish Kancharla|[WAB tests (Ruby)](https://github.com/DEFRA/water-abstraction-acceptance-tests)||
 
 ## Test principles
 
