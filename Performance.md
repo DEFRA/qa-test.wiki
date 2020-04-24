@@ -38,6 +38,7 @@ While there is plenty of documentation on the web, this page intends to show wha
 * Access to Jenkins in order to run tests from a performance test server
 
 This is what a typical JMeter test plan looks like:
+
 ![Annotated JMeter screen labelling the main features](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-test-plan-full.png)
 
 ## Install JMeter
