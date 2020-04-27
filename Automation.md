@@ -61,7 +61,7 @@ You will need the following, as a minimum, to get started:
 * An off-network Mac or PC with the ability to access your test environment - you will most likely need access to our Virtual Private Network. Speak to a colleague on a similar project to find out how to access this.
 * A [[Github]]​ account, and access to https://github.com/defra .
 * Basic familiarity with the Shell (Terminal) or Command Line Interface. [List of Mac Terminal commands​](https://gist.github.com/poopsplat/7195274)
-* A script editor, such as [Atom](https://atom.io/), Sublime Text, or Visual Studio.
+* A script editor, such as [Atom](https://atom.io/), Sublime Text, IntelliJ or Visual Studio.
 
 ### Next steps
 
