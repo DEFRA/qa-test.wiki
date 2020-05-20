@@ -142,13 +142,12 @@ You should then switch to a new branch when you start a new piece of work.
 
 ### If things go wrong
 
-Sometimes, Git and your computer can get out of sync. If pulling the latest code doesn't help then save a copy of your repository elsewhere on your machine, and try the following:
+Sometimes, Git and your computer can get out of sync. If you're certain that the "remote" (online) version of the code is correct (make a backup if unsure), then use the following:
 
 ```bash
+git fetch origin
 git reset --hard origin/master
 ```
-
-If this doesn't work then delete your repository from your machine and clone the fresh code from GitHub.
 
 Committing little and often, and keeping your pull requests small are the safest ways to prevent things going wrong.
 
