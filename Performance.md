@@ -95,7 +95,7 @@ On Firefox, go to preferences > general > network settings and set:
 * Port: 8000 (or whichever one you chose for the HTTP Test Script Recorder)
 * Tick the option to allow HTTPS.
 
-There is a tool called FoxyProxy which allows for quick proxy switching, but I haven't been able to get this working.
+There is a tool called FoxyProxy which allows for quick proxy switching.
 
 ### Trust the JMeter certificate
 
