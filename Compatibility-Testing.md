@@ -19,7 +19,7 @@ The product also benefits from a free training course in [Pluralsight](https://w
 DEFRA, in particular the Environment Agency, relies heavily on the use of maps in order to convey and manage information.  Identifying defects in visual elements such as Maps has often required human effort and has therefore been unsuitable for automation.  Our Flood Service has recently invested time into looking into the commercial product [AppiTools Eyes](https://applitools.com/blog/applitools-eyes-introduction-to-automated-visual-ui-testing/) and results so far are very promising.  
 
 ### NightWatch
-Insert animated digger here.
+[NightwatchJS](https://nightwatchjs.org/) is a mature (2014), free, Javascript Automation Framework.  The product is used in a number of test repos across the DEFRA estate but does not have the same uptake as Webdriver IO.  Relatively speaking it is not as widely adopted across industry as Webdriver IO, primarily due to the seemingly smaller support communities available, that said it still boasts 24m npm downloads.  The key advantage that nightwatch is able to push is the lightweight nature, with an emphasis on reduced dependency requirements meaning it aims to include everything you need in automation testing in one package.  Its a very useful tool for quickly building a test project and learning more about how to automate.
 
 ### Protractor
 Insert an even more animated digger here.
