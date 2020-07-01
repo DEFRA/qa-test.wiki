@@ -43,10 +43,10 @@ Whenever you write tests, make it as easy as possible to hand them over to a col
 * Selectively use comments to make your tests easy to understand out of context.
 * Make sure any other details on how to test are documented, so you can hand them over. For example, how to refresh data on the test environment, update environment variables or simulate emails.
 * Use a linting tool (such as Rubocop) regularly to check code syntax.
-* Ensure that the `master` branch is always shippable: all tests and linting pass.
+* Ensure that the `main` or `master` branch is always shippable: all tests and linting pass.
 * Get all complex changes reviewed under a pull request.
 * Remove redundant code, comments and debugging statements.
-* Developer advice is to use small, repeatable helper functions to help you reuse parts of your step definitions. [Example helper functions](https://github.com/DEFRA/waste-exemptions-acceptance-tests/blob/master/features/support/validation_helpers.rb)
+* Developer advice is to use small, repeatable helper functions to help you reuse parts of your step definitions. [Example helper functions](https://github.com/DEFRA/waste-exemptions-acceptance-tests/blob/main/features/support/validation_helpers.rb)
 
 ## Automation setup
 
