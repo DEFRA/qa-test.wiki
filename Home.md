@@ -8,13 +8,15 @@ What we do is governed by [quality assurance and test standards](https://github.
 
 Defra team members can contact us on Defra Digital Slack (#qa-test channel) or Yammer (DDTS Quality Assurance & Test Community). Many of us are also on cross-government Slack.
 
-We recommend that you use a browser that isn't Internet Explorer to access this wiki - although it is still usable.
+We recommend that you use a browser that isn't Internet Explorer to access this wiki.
 
 ### Guides
 
 * [[Accessibility]] - an overview of our approach in Defra with links to government guidance
     * [[Accessibility checklist]] - to test against Web Content Accessibility Guidelines
+* [[API Testing]] - overview and tools
 * [[Automation]] - the frameworks and repositories that we use
+* [[Compatibility Testing]] - test frameworks and integrated environments
 * [[GitHub]] - the process we use to manage test repositories
 * [[Jira]] - including who to contact for assistance
 * [[Performance]] - a guide to performance testing using JMeter
