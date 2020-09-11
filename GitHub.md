@@ -25,7 +25,7 @@ You will need:
 
 Once you have these, then:
 
-* [Install and set up Git on your machine](https://www.atlassian.com/git/tutorials/install-git). Alternatively, there are some useful [Mac-specific setup instructions from Alan Cruikshanks](https://github.com/Cruikshanks/mac-setup/blob/master/git.md).
+* [Install and set up Git on your machine](https://www.atlassian.com/git/tutorials/install-git). Alternatively, there are some useful [Mac-specific setup instructions from Alan Cruikshanks](https://github.com/Cruikshanks/mac-setup/blob/main/git.md).
 * Navigate to the root folder in your command line with `cd ~`
 * Create and navigate to a projects folder: `mkdir projects` and `cd projects`
 * Copy the latest code from the repository you're working with. For example, `git clone https://github.com/DEFRA/qa-test.git`
@@ -105,7 +105,7 @@ Some abbreviations:
 
 ### Create a pull request
 
-A pull request (PR) is asking your colleagues if they're happy for you to pull your changes into the `master` branch of the repository. As [master is always shippable](https://github.com/DEFRA/software-development-standards/blob/master/principles/coding_principles.md), it's your responsibility to ensure that the code works beforehand.
+A pull request (PR) is asking your colleagues if they're happy for you to pull your changes into the `main` or `master` branch of the repository. As [main/master is always shippable](https://github.com/DEFRA/software-development-standards/blob/master/principles/coding_principles.md), it's your responsibility to ensure that the code works beforehand.
 
 Before you raise a pull request, you therefore need to:
 * Ensure that all of your tests pass.
@@ -131,10 +131,10 @@ Once your colleagues are happy with the code and all automated checks pass, you 
 
 You should then take the opportunity to delete the branch you worked on.
 
-To help prevent the code getting out of sync on your local machine, you should then also switch to `master` and pull the latest code:
+To help prevent the code getting out of sync on your local machine, you should then also switch to `main` or `master` and pull the latest code:
 
 ```bash
-git checkout master
+git checkout main
 git pull
 ```
 
@@ -146,7 +146,7 @@ Sometimes, Git and your computer can get out of sync. If you're certain that the
 
 ```bash
 git fetch origin
-git reset --hard origin/master
+git reset --hard origin/main
 ```
 
 Committing little and often, and keeping your pull requests small are the safest ways to prevent things going wrong.
