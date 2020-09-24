@@ -13,7 +13,7 @@ A number of automation frameworks are available for Javascript.
 ### Cypress
 [Cypress](https://www.cypress.io/) is another free Javascript Automation Framework.  Although it hasn't been out as long as WDIO, the product is highly effective at web testing.  The downside of the use of the product is the lack of cross browser compatibility testing but the authors feel that this is becoming less of a problem.  Cypress is currently in the [adopt category of the ThoughtWorks radar](https://www.thoughtworks.com/radar/tools/cypress) indicative of the view of the test industry for this product.
 
-The product also benefits from a free training course in [Pluralsight](https://www.pluralsight.com/courses/codemash-session-01) as well as [formal training through Safebear](https://safebear.co.uk/mat) as part of training in several automation tools.
+The product also benefits from a free training course in [Pluralsight](https://www.pluralsight.com/courses/codemash-session-01), a [more formal paid course](https://www.pluralsight.com/courses/cypress-end-to-end-javascript-testing) as well as [formal training through Safebear](https://safebear.co.uk/mat) as part of training in several automation tools.
 
 ### AppliTools Eyes
 DEFRA, in particular the Environment Agency, relies heavily on the use of maps in order to convey and manage information.  Identifying defects in visual elements such as Maps has often required human effort and has therefore been unsuitable for automation.  Our Flood Service has recently invested time into looking into the commercial product [AppiTools Eyes](https://applitools.com/blog/applitools-eyes-introduction-to-automated-visual-ui-testing/) and results so far are very promising.  
