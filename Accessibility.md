@@ -45,13 +45,11 @@ You should familiarise yourself with how a screen reader works to help understan
 
 ## Accessibility statements
 
-Since 23 September 2019, all new services or ones which are having major new features added, need an accessibility statement.
+Since 23 September 2020, all external and internal services being built or updated must be accessible and have an accessibility statement.
 
 [Link to GOV.UK accessibility statement guidance](https://www.gov.uk/guidance/make-your-website-or-app-accessible-and-publish-an-accessibility-statement) which contains a [sample statement](https://www.gov.uk/government/publications/sample-accessibility-statement/sample-accessibility-statement-for-a-fictional-public-sector-website).
 
-Existing services undergoing minimal change need to have an up-to-date statement by 23 September 2020.
-
-Defra have published accessibility statements for [Waste Exemptions](https://wasteexemptions.service.gov.uk/pages/accessibility) and [Waste Carriers](https://wastecarriersregistration.service.gov.uk/fo/pages/accessibility).
+Example Defra accessibility statements for [Waste Exemptions](https://wasteexemptions.service.gov.uk/pages/accessibility) and [Waste Carriers](https://wastecarriersregistration.service.gov.uk/fo/pages/accessibility).
 
 ## Recommended reading and viewing
 
@@ -67,8 +65,9 @@ Defra have published accessibility statements for [Waste Exemptions](https://was
 Defra colleagues have attended the following courses and found them useful:
 
 * [Upcoming government training](https://designnotes.blog.gov.uk/events-and-training-in-the-user-centred-design-community/) including the Introduction to Accessibility
-* [Introduction to web accessibility by Webcredible](https://www.webcredible.com/training/web-accessibility-training/)
+* [Introduction to web accessibility by Inviqa (formerly Webcredible)](https://inviqa.com/what-we-do/training/web-accessibility-training)
 * [Udacity: web accessibility course](https://eu.udacity.com/course/web-accessibility--ud891) (free online course for those with a grounding in HTML, CSS and Javascript)
+* [Government user-centred design training is not currently available](https://www.gov.uk/service-manual/design/user-centred-design-training-and-events).
 
 ## More links
 
