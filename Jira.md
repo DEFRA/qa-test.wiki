@@ -8,12 +8,12 @@ If you're already in Jira, go to the "Request Jira access" project in Jira and c
 
 ## Site admins
 
-The current Jira site admins (as at March 2020) are:
+The current Jira site admins (as at October 2020) are:
 
 * Andrew Hick
 * Charlie Beckett
+* Colin Banno-Thornton
 * David Thomas
-* Ellen Haggan
 * Helen Adams
 * Howard Davis
 * Ian Carroll
