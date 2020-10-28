@@ -66,7 +66,7 @@ Skip this section if you are not interested in publishing your repository to Git
 
 ### Install Cypress
 
-(based on [Cypress's installation instructions])(https://docs.cypress.io/guides/getting-started/installing-cypress.html#npm-install)
+This is based on [Cypress's installation instructions](https://docs.cypress.io/guides/getting-started/installing-cypress.html#npm-install)
 
 1. `npm install`
 2. `npm init`
