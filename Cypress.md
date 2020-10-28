@@ -107,9 +107,11 @@ By this stage you should hopefully have a basic, working accessibility test suit
 
 If you plan to reuse functions such as the Axe violation callback and your customised `cy.checkA11y()` function, then you will save time and make your tests more readable by converting them to custom commands.
 
-See [/cypress/support/commands.js](./cypress/support/commands.js) to see how they have been implemented here.
+[Custom commands example](https://github.com/andrewhick/andrewhick-test/blob/main/cypress/support/commands.js)
 
 ## Pitfalls
+
+This section covers some of the issues you may face when setting up a test suite.
 
 ### 1 accessibility violation was detected: expected 1 to equal 0
 
