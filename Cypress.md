@@ -35,6 +35,14 @@ Running an existing Cypress test suite usually involves the following steps:
 3. `npx cypress open` to open the Cypress test window
 4. `npx cypress run` to run from command line instead
 
+### Example test suites
+
+* [Cypress example repositories](https://github.com/cypress-io) including [cypress-realworld-app](https://github.com/cypress-io/cypress-realworld-app)
+* [andrewhick-test](https://github.com/andrewhick/andrewhick-test) - a simple navigation and accessibility test done in my spare time
+* [sroc-acceptance-tests](https://github.com/DEFRA/sroc-acceptance-tests) - a proof of concept on Strategic Review of Charging, using Cypress with Cucumber
+
+If anyone knows any current, real-life examples in Defra or elsewhere then please add them here.
+
 ## Set up a new Cypress project
 
 This guide covers how to set up a new project from scratch, including:
