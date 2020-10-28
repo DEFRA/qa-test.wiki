@@ -21,7 +21,6 @@ Cypress have also published a [list of suggested courses](https://docs.cypress.i
 
 This setup guide assumes that you already have a basic knowledge of:
 
-* Cypress
 * Terminal / command prompt
 * GitHub
 * Node Package Manager (npm)
@@ -73,8 +72,9 @@ Skip this section if you are not interested in publishing your repository to Git
 2. `npm init`
 3. `npm install cypress --save-dev`
 4. `npx cypress open` - this creates the folder structure the first time it is run, containing example tests.
-5. Run tests from command line using `npx cypress run`
-6. Update cypress.json to include your base URL, set a default timeout, and prevent tests running every time tests are updated, to prevent unnecessary noise:
+5. Write tests in your cypress/integration folder
+6. Run tests from command line using `npx cypress run`
+7. Update cypress.json to include your base URL, set a default timeout, and prevent tests running every time tests are updated, to prevent unnecessary noise:
 
 ```json
     "baseUrl" : "https://www.example.com",
