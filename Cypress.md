@@ -1,10 +1,8 @@
-(Work in progress)
+This page covers using Cypress for automated testing, along with Axe to test for accessibility. Cypress is currently undergoing trials in Defra.
 
-This page covers using Cypress for end-to-end automated testing, along with Axe to test for accessibility. Cypress is currently undergoing trials in Defra.
+The [Cypress website](https://www.cypress.io/) has the latest detailed documentation.
 
-Refer to the [Cypress website](https://www.cypress.io/) for the latest detailed documentation.
-
-Cypress is an automated test tool based on JavaScript, which works by injecting test code directly into the browser. By default, it does not require separate feature, step definition and page object files.
+Cypress is an end-to-end test tool based on JavaScript, which works by injecting test code directly into the browser. By default, it does not require separate feature, step definition and page object files, although it can be used with Cucumber.
 
 * **Advantages:** easy to set up, simple structure, no need to worry about dependency management, tests are less flaky
 * **Disadvantages:** minimal support across multiple browsers, domains, tabs; hard to talk to backend
@@ -78,6 +76,8 @@ Skip this section if you are not interested in publishing your repository to Git
 
 ### Install and set up Axe
 
+Skip this section if you are not planning to incorporate automated accessibility testing into your suite.
+
 Based on [Tim Deschryver's tutorial](https://timdeschryver.dev/blog/setting-up-cypress-with-axe-for-accessibility) plus extra information as needed.
 
 1. `npm i --save-development axe-core cypress-axe` installs the two main components
@@ -101,7 +101,7 @@ Based on [Tim Deschryver's tutorial](https://timdeschryver.dev/blog/setting-up-c
     )
 ```
 
-By this stage you should hopefully have a basic, working test suite. Run it with `npx cypress run` and check the outputs.
+By this stage you should hopefully have a basic, working accessibility test suite. Run it with `npx cypress run` and check the outputs.
 
 ### Convert shared functions to custom commands
 
