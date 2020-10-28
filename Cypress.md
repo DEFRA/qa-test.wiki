@@ -59,7 +59,7 @@ Skip this section if you are not interested in publishing your repository to Git
 
 ### Install Cypress
 
-[Cypress installation instructions](https://docs.cypress.io/guides/getting-started/installing-cypress.html#npm-install)
+(based on [Cypress's installation instructions])(https://docs.cypress.io/guides/getting-started/installing-cypress.html#npm-install)
 
 1. `npm install`
 2. `npm init`
@@ -69,7 +69,7 @@ Skip this section if you are not interested in publishing your repository to Git
 6. Update cypress.json to include your base URL, set a default timeout, and prevent tests running every time tests are updated, to prevent unnecessary noise:
 
 ```json
-    "baseUrl" : "https://www.andrewhick.com",
+    "baseUrl" : "https://www.example.com",
     "defaultCommandTimeout" : 5000,
     "watchForFileChanges": false
 ```
