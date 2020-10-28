@@ -1,6 +1,6 @@
 (Work in progress)
 
-This page covers using Cypress for end-to-end automated testing. The tool is currently undergoing trials in Defra.
+This page covers using Cypress for end-to-end automated testing, along with Axe to test for accessibility. Cypress is currently undergoing trials in Defra.
 
 Refer to the [Cypress website](https://www.cypress.io/) for the latest detailed documentation.
 
@@ -17,9 +17,11 @@ We recommend the following Pluralsight course:
 
 This course makes heavy use of a test repository where you will need to update the app you are testing, by adding attributes such as `[data-cy=username]` to page elements. In real life you may not have the power to do this. The course also covers identifying elements by HTML identifiers too.
 
+Cypress have also published a [list of suggested courses](https://docs.cypress.io/examples/media/courses-media.html) (including this one).
+
 ## Setup
 
-This setup guide assumes that you have a basic knowledge of:
+This setup guide assumes that you already have a basic knowledge of:
 
 * Cypress
 * Terminal / command prompt
@@ -42,20 +44,6 @@ This guide covers how to set up a new project from scratch, including:
 * installing and running Cypress
 * adding Axe to test for accessibility 
 
-### Example 'Hello world' test
-
-This is the simplest possible test once your test suite is set up. It flags a full set of accessibility rules and does not provide detailed output to the terminal, just the number of violations on failure.
-
-```javascript
-describe('Hello world', () => {
-  it('should be accessible', () => {
-    cy.visit('/')
-    cy.injectAxe()
-    cy.checkA11y()
-  })
-})
-```
-
 ### Set up Git
 
 Skip this section if you are not interested in publishing your repository to GitHub.
@@ -68,7 +56,7 @@ Skip this section if you are not interested in publishing your repository to Git
 4. `git checkout -b main`
 5. `git add .`
 6. `git commit am "First commit"`
-7. `git remote add origin https://github.com/andrewhick/andrewhick-test.git` (replace this with your GitHub username and test repository name)
+7. `git remote add origin https://github.com/andrewhick/waste-exemptions-cypress.git` (replace this with your GitHub username and test repository name)
 5. `git push -u origin main`
 
 ### Install Cypress
@@ -79,7 +67,7 @@ Skip this section if you are not interested in publishing your repository to Git
 2. `npm init`
 3. `npm install cypress --save-dev`
 4. `npx cypress open` - this creates the folder structure the first time it is run, containing example tests.
-5. Run test from command line using `npx cypress run`
+5. Run tests from command line using `npx cypress run`
 6. Update cypress.json to include your base URL, set a default timeout, and prevent tests running every time tests are updated, to prevent unnecessary noise:
 
 ```json
@@ -97,7 +85,7 @@ Based on [Tim Deschryver's tutorial](https://timdeschryver.dev/blog/setting-up-c
 3. Add `cy.injectAxe()` to the test after page load
 4. Add `cy.checkA11y()` when you want to test the page
 5. Add a [violation callback](https://github.com/avanslaars/cypress-axe#using-the-violationcallback-argument) to give meaningful information in terminal
-6. Ask Axe to [only flag the rules you want to test against](https://www.npmjs.com/package/cypress-axe#cychecka11y), such as WCAG v2.1 levels A and AA
+6. Ask Axe to [only flag the rules you want to test against](https://www.npmjs.com/package/cypress-axe#cychecka11y), such as Web Content Accessibility Guidelines v2.1 levels A and AA. If you don't do this then Axe will also flag best practices as well as WCAG violations.
 
 ```javascript
     // Checks for accessibility against WCAG 2.1 A and AA, and outputs a meaningful response back to the terminal
@@ -117,7 +105,7 @@ By this stage you should hopefully have a basic, working test suite. Run it with
 
 ### Convert shared functions to custom commands
 
-If you plan to reuse functions such as the violation callback and your customised `cy.checkA11y()` function, then you will save time and make your tests more readable by converting them to custom commands.
+If you plan to reuse functions such as the Axe violation callback and your customised `cy.checkA11y()` function, then you will save time and make your tests more readable by converting them to custom commands.
 
 See [/cypress/support/commands.js](./cypress/support/commands.js) to see how they have been implemented here.
 
@@ -141,14 +129,6 @@ This is what a report looks like:
 └─────────┴─────────────────────┴────────────┴─────────────────────────────────────────────────────────────────────────────────────────────────────────────┴───────┘
 ```
 
-[Axe bug logged and closed for '1=0' error](https://github.com/avanslaars/cypress-axe/issues/34) (someone else had the same issue as me and didn't understand the output)
-
-### Refused to evaluate a string as JavaScript because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: "script-src 'self' 'unsafe-inline'".
-
-This occurred because Cypress did not recognise the Content Security Policy (CSP) I'd set in the meta tags on my website. Instead they need to be set at server level.
-
-Based on [advice when I asked about it on StackOverflow](https://stackoverflow.com/questions/64306273/cypress-and-axe-seem-to-ignore-content-security-policy), I decided to comment out the CSP meta tag on my website and the tests ran again.
-
 ### Non-WCAG rules were still included in scope
 
 I tried setting rules to only test for WCAG 2.1 A and AA as follows:
@@ -166,7 +146,7 @@ I tried setting rules to only test for WCAG 2.1 A and AA as follows:
     })
 ```
 
-But this still seemed to flag up landmark violations, which aren't part of WCAG 2.1 A/AA. I don't know why yet, but I found another solution which worked:
+But this still seemed to flag up landmark violations, which aren't part of WCAG 2.1 A/AA. I don't know why yet (suggestions welcome), but I found another solution which worked:
 
 Instead, skipping the configureAxe step and applying the config directly to `cy.checkA11y()` worked for me:
 
@@ -184,13 +164,9 @@ Instead, skipping the configureAxe step and applying the config directly to `cy.
     )
 ```
 
-## Useful links
+## Further reading on Cypress and Axe
 
 * [Documentation on cy.checkA11y()](https://www.npmjs.com/package/cypress-axe#cychecka11y)
 * [NPM documentation on cypress-axe](https://www.npmjs.com/package/cypress-axe)
 * [Axe rules configuration](https://www.deque.com/axe/core-documentation/api-documentation/#parameters-1)
 * [List of available rules tags](https://www.deque.com/axe/core-documentation/api-documentation/#axe-core-tags)
-* [Example config](https://dev.to/aaronktberry/a11y-testing-web-apps-with-axe-core-150d) (not yet used successfully!)
-* [Documentation on axe.configure](https://www.deque.com/axe/core-documentation/api-documentation/#api-name-axeconfigure) (not yet used successfully!)
-
-
