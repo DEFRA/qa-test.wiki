@@ -13,7 +13,7 @@ We recommend the following Pluralsight course:
 
 * [Cypress: end-to-end Javascript testing](https://app.pluralsight.com/library/courses/cypress-end-to-end-javascript-testing/table-of-contents) by Adhithi Ravichandran
 
-This course makes heavy use of a test repository where you will need to update the app you are testing, by adding attributes such as `[data-cy=username]` to page elements. In real life you may not have the power to do this. The course also covers identifying elements by HTML identifiers too.
+This course makes heavy use of a test repository where you will need to update the app you are testing, by adding attributes such as `[data-cy=username]` to page elements. In real life you may not have the power to do this. The course also covers identifying elements by HTML identifiers too. [Mind map from the course](https://www.andrewhick.com/maps/#cypress)
 
 Cypress have also published a [list of suggested courses](https://docs.cypress.io/examples/media/courses-media.html) (including this one).
 
