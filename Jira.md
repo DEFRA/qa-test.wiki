@@ -2,6 +2,8 @@ Most Defra digital services use Jira to track their work. Some services also use
 
 ## Requesting access
 
+Anyone with a Defra group email address can sign up from our Jira homepage on [eaflood.atlassian.net](https://eaflood.atlassian.net/).
+
 For EU Exit projects, please contact Rachel Hammond.
 
 If you're already in Jira, go to the "Request Jira access" project in Jira and create an issue there. Alternatively, contact the #jira-support channel on Defra Digital Slack, or contact one of the admins listed here.
@@ -10,13 +12,11 @@ If you're already in Jira, go to the "Request Jira access" project in Jira and c
 
 The current Jira site admins (as at October 2020) are:
 
-* Andrew Hick
+* Andrew Hick (until Jan 2021)
 * Charlie Beckett
 * Colin Banno-Thornton
 * David Thomas
 * Helen Adams
-* Howard Davis
-* Ian Carroll
 * Jason Griffiths
 * Rachel Hammond
 
