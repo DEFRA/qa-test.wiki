@@ -5,10 +5,10 @@ Our programme covers several Environment Agency services regulating fishing, flo
 |Service|QA contact|Test repositories|General information|
 |---|---|---|---|
 |Flood risk activity exemptions|Andrew Hick|[FRAE tests (Ruby)](https://github.com/DEFRA/flood-risk-acceptance-tests)|[FRAE info](https://github.com/DEFRA/ruby-services-team/tree/master/services/frae)|
-|I want to fish|Howard Davis|[RCR frontend tests (Node.JS)](https://github.com/DEFRA/rod-catch-returns-frontend-tests)||
+|I want to fish|Andrew Hick and Naimulla Khan|[RCR frontend tests (Node.JS)](https://github.com/DEFRA/rod-catch-returns-frontend-tests)||
 |Waste carriers|Andrew Hick|[WCR tests (Ruby)](https://github.com/DEFRA/waste-carriers-acceptance-tests)|[Waste carriers info](https://github.com/DEFRA/ruby-services-team/tree/master/services/wcr)|
 |Waste exemptions|Andrew Hick|[WEX tests (Ruby)](https://github.com/DEFRA/waste-exemptions-acceptance-tests)|[Waste exemptions info](https://github.com/DEFRA/ruby-services-team/tree/master/services/wex)|
-|Waste permits|Amruta Bendre|[WP acceptance tests (Node.JS)](https://github.com/DEFRA/waste-permits-acceptance-tests), [WP integration tests (Node.JS)](https://github.com/DEFRA/waste-permits-integration-tests)||
+|Waste permits||[WP acceptance tests (Node.JS)](https://github.com/DEFRA/waste-permits-acceptance-tests), [WP integration tests (Node.JS)](https://github.com/DEFRA/waste-permits-integration-tests)||
 |Water abstraction|Harish Kancharla|[WAB tests (Ruby)](https://github.com/DEFRA/water-abstraction-acceptance-tests)||
 
 ## Test principles
