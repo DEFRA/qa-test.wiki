@@ -20,6 +20,7 @@ The current Jira site admins (as at January 2021) are:
 * Matt Wiggans
 * Rachel Hammond
 * Richie Wilson
+* Tim Tamimi
 
 ## Project types
 
