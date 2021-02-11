@@ -1,13 +1,24 @@
-(Work in progress)
-
 The Quality Assurance & Test team uses an assurance checklist to help us work consistently across digital services and follow our [quality assurance and test standards](https://github.com/DEFRA/software-development-standards).
 
-If asked to complete a checklist, the tester should self-certify by giving a Red/Amber/Green status to each item in the checklist, with comments and links as needed.
+If asked to complete a checklist, the test engineer should self-certify by giving a Red/Amber/Green status to each item in the checklist, with comments and links as needed.
+
+## Project information
+
+Provide the following information and web addresses back to the QA & Test team when self-certifying:
+
+* Service or project name
+* Self assured by (test engineer's name)
+* Self assurance date
+* Link to project level test strategy (sometimes referred to as a 'test plan' or 'test approach', this is the high level document relating to testing activities on a whole within a digital project)
+* Folder for additional test documentation
+* Link to Jira or Azure DevOps board
+* Links to test repositories
+* Links to any handover or how to documents
 
 ## Agile documentation
 
 1. Services must have a clearly defined project level test strategy (a high level overview not related to other projects or single stories)
-1. Project level test strategy accessible by all members of core project team
+1. Project level test strategy is accessible by all members of core project team
 1. Services must have review their project level test strategy every 6 months or commencing work on new major functionality
 1. Services must complete a Test Completion Report before entering Beta Public
 1. Service must complete a Test Completion Report when a major change is undertaken
