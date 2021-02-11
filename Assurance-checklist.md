@@ -43,7 +43,7 @@ If asked to complete a checklist, the tester should self-certify by giving a Red
 1. Smoke tests in place
 1. Testing should evidence coverage of happy and sad paths
 
-##
+## Automation
 
 1. 80% of functionality should be covered by automated tests
 1. Suitable environments for test scripting and execution with appropriate access are in place
