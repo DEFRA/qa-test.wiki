@@ -4,23 +4,11 @@ Most Defra digital services use Jira to track their work. Some services also use
 
 Anyone with a Defra group email address can sign up from our Jira homepage on [eaflood.atlassian.net](https://eaflood.atlassian.net/).
 
-For EU Exit projects, please contact Rachel Hammond.
+For Major Projects (e.g. EU Trade and Future Farming) please email DDTSMajorProjectsPMO@defra.gov.uk for access.
 
 For users from external domains, the Defra delivery or project manager should contact the admins to discuss.
 
-If you're already in Jira, go to the "Request Jira access" project in Jira and create an issue there. Alternatively, contact the #jira-support channel on Defra Digital Slack, or contact one of the admins listed here.
-
-## Site admins
-
-The current Jira site admins (as at February 2021) are:
-
-* Colin Banno-Thornton
-* David Thomas
-* Helen Adams
-* Jason Griffiths
-* Rachel Hammond
-* Richie Wilson
-* Tim Tamimi
+If you're already in Jira, go to the "Request Jira access" project in Jira and create an issue there. Alternatively, contact the #jira-support channel on Defra Digital Slack.  
 
 ## Project types
 
