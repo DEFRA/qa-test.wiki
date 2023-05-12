@@ -85,11 +85,30 @@ There are frameworks, such as [Cypress](https://www.cypress.io/) and [Protractor
 
 **Given** reflects the start state of the test, **When** reflects the thing the user does, and **Then** shows the end state.
 
-Best practice is to only have one Given, When and Then per scenario, so you’re only testing one thing at a time.
+Best practice is to:
+
+* only have one Given, When and Then per scenario, so you’re only testing one thing at a time.
+* Pre-Conditions
+  * Use Background when we required to run the same steps before each scenario 
+  * Use Before to run setup specific for one scenario 
+  * Background will run after each Before hook on a scenario
+* Structure
+  * Use But to add negative conditions to a Test
+  * Avoid duplicate scenarios
+    * use parameters - eg. When I submit a certificate as <user-type>   
+        Then a pdf will be provided as a link
+  * Imperative v Declarative Actions
+    * symptom of this is too many "And" keywords ( imperatives / actions )
+    * merge multiple steps into one which is more descriptive ( declaratives ) 
+  * Data Tables v Data Examples 
+    * prefer to use a scenario outline that provides data examples declared at the scenario level 
+    * avoid step level data tables 
+      * multiple single row step level data tables can be confusing to read
+* Make Scenarios Independent and Deterministic
+  * scenarios should be de-coupled and not depend upon each other 
+  * use tagging and group scenarios as smoke or sanity tests eg @Smoke, @Sanity
 
 Each Given/When/Then line finds the exact text within the Step Definitions, and runs that code.
-
-Depending on the framework, it's usually possible to parameterise the steps. For example, the steps in `Given I sign in as an "admin_user"` can be reused for a different user type.
 
 #### Step definitions
 
