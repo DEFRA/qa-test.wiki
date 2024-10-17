@@ -75,7 +75,8 @@ JMeter is a collection of jar files and so doesn't need an install. It's a matte
 On a DEFRA Laptop ensure that you have Java installed at v8 or higher. 
 
 Start a cmd prompt and type: 
-```java -version
+```zsh
+java -version
 ```
 Kill the cmd prompt (to avoid confusion later). 
 
@@ -92,7 +93,9 @@ Click "New" and add the path to JMeter e.g. "C:\home\apache-jmeter-5.6.3\bin"
 "OK" / "OK". 
 
 Start a new cmd prompt. 
-Type "set PATH" and ensure you can see the JMeter path. 
+Type "set PATH" and ensure you can see the JMeter path has been added. 
+
+To start JMeter type "JMeter".
 
 If you don't set the Path then comments later about running JMeter from the cmdline have to be executed from the /bin folder or you have to fully qualify the path to JMeter.bat. 
 
@@ -109,6 +112,7 @@ Remember to save the whole test plan regularly in case JMeter crashes. This will
 |Action|Details|
 |-----|-----|
 |Add a thread group|`Right click Test Plan > Add > Threads > Thread Group`<br><br>This tells JMeter how many users send how many requests over time.  For example, 5 users starting 1 second apart, running twice.|
+|Add User Defined Variables|`Right click Test Plan > Add > Config Element > User Defined Variables`<br><br>This tells JMeter what values to use throughout all Thread Groups.|
 |Add HTTP Request Defaults|`Right click Thread Group > Add > Config Element > HTTP Request Defaults`<br><br>This defines the default properties for each request so that they don't have to be repeated in each test step. Under the HTTP Request, enter the root URL for your test environment.|
 |Add a cookie handler|`Right click Thread Group > Add > Config Element > HTTP Cookie Handler`<br><br>Required so that the tests can support cookies. This should work out of the box with no changes.|
 |Add a transaction controller|`Thread Group > Add > Logic Controller > Transaction Controller, clicking generate parent sample`<br><br>This is the "folder" where your recorded tests will be stored.|
@@ -118,6 +122,48 @@ Remember to save the whole test plan regularly in case JMeter crashes. This will
 At this stage, your test plan should hopefully look something like this:
 
 ![JMeter test plan tree](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-test-plan.png)
+
+The User Defined Variables, because it is outside the Thread Group, allows you to set variables that will be used by ALL Thread Groups. 
+
+By using the "__P" (Read a property) function it's possible to pass variables into JMeter either at the cmdline or via Azure Load Test. 
+
+Frequently used variables might be: 
+![JMeter User Defined Variables](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-user-defined-var.png)
+
+The "__P" function reads an external Property. https://jmeter.apache.org/usermanual/functions.html#__P
+
+For example "users" variable: 
+${__P(USERS,1)}
+The variable used by the rest of JMeter will be "users" (lower case). 
+The Property read from an external source is "USERS" (upper case).  
+If there is no value to "USERS", then use the default value 1. 
+
+The variables can then be used within the JMeter script, for example: 
+![JMeter Thread Group with Variables](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-thread-group-with-vars.png)
+
+To pass the Properties to JMeter, either use the cmdline and name each property or a sperate <name>.properties file containing all properties. 
+
+Cmdline example: 
+```zsh
+jmeter -n -t "../../Tests/project-name/Testplan.jmx" -JUSERS=10 -JHOST=fmp-tst.aws.defra.cloud -l ../../Tests/water-abstraction/testresults.jtl -e -o  "../../Tests/water-abstraction/htmlreport"
+```
+* -n - NonGUI mode 
+* -t - use this test plan. 
+* -J - define the property USERS=10 
+* -J - define the property HOST=fmp-tst.aws.defra.cloud. 
+* -l - put the results here. 
+* -e -o  - generate a report at the end of the run and put it in this output folder. 
+
+Cmdline .properties example:
+```zsh
+mytest.properties 
+    USERS=10
+    HOST=-fmp-tst.aws.defra.cloud 
+```
+
+```zsh
+jmeter -n -t "../../Tests/project-name/Testplan.jmx" -p ../../Tests/mytest.properties -l ../../Tests/water-abstraction/testresults.jtl -e -o  "../../Tests/water-abstraction/htmlreport"
+```
 
 ## Configure Firefox to record tests
 
@@ -138,6 +184,23 @@ There is a tool called FoxyProxy which allows for quick proxy switching.
 For Firefox to allow you to record tests, you need to trust the certificate issued by JMeter. In the JMeter recorder, click Start and you'll see a window giving details of the certificate. This will be stored in JMeter's install directory, under `/bin`.
 
 You'll need Firefox to trust the Apache certificate authority. [Certificate instructions](https://jmeter.apache.org/usermanual/component_reference.html#install_cert)
+
+## Record tests using Developer Tools to create a HAR 
+An alternative way to create JMeter scripts is to create an HTTP Archive (HAR) and use an online converter to generate a JMeter script. 
+
+The out-of-the-box recording feature of JMeter requires the ability to change browser proxy settings which isn’t permitted in DEFRA PCs (it may be possible on an off-network machine). 
+
+Blazemeter offers a Chrome browser extension to record traffic and create JMeter scripts. Again, adding extensions isn’t permitted on DEFRA PCs. 
+
+Instead, use Developer Tools. 
+Step through the browser steps. 
+Right click on the recorded steps in Developer Tools and select “Save All as HAR with content”.  
+Follow the instructions here: [JMX Converter](https://help.blazemeter.com/docs/guide/integrations-jmx-converter.htm?TocPath=Test%20Creation%20Tools%7C_____3#Converti)  to convert the HAR into a JMeter script. 
+
+NOTE: Be cautious about what is in the recorded HAR as it is leaving the DEFRA network. Edit the HAR to remove passwords or other sensitive data before converting. 
+
+(The same warning applies to the Blazemeter Chrome Extension. It also sends the recorded steps out of DEFRA to carry out the conversion server-side at Blazemeter.)
+
 
 ## Set up your test environment
 
