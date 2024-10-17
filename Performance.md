@@ -21,6 +21,7 @@ JMeter running on a local PC or Mac can only sustain a small number of virtual u
 * [Configure Firefox to record tests](https://github.com/DEFRA/qa-test/wiki/Performance#configure-firefox-to-record-tests)
 * [Set up your test environment](https://github.com/DEFRA/qa-test/wiki/Performance#set-up-your-test-environment)
 * [Record a test](https://github.com/DEFRA/qa-test/wiki/Performance#record-a-test)
+* [Record a test using Developer Tools](https://github.com/DEFRA/qa-test/wiki/Performance#record-tests-using-developer-tools-to-create-a-har)
 * [Delete the items you don't want](https://github.com/DEFRA/qa-test/wiki/Performance#delete-the-items-you-dont-want)
 * [Make the tests repeatable](https://github.com/DEFRA/qa-test/wiki/Performance#make-the-tests-repeatable)
 * [Add assertions](https://github.com/DEFRA/qa-test/wiki/Performance#add-assertions)
