@@ -10,6 +10,8 @@ While there is plenty of documentation on the web, this page intends to show wha
 
 [JMeter user manual](https://jmeter.apache.org/usermanual/)
 
+JMeter running on a local PC or Mac can only sustain a small number of virtual users and is impacted by whatever else is consuming your laptop resources. Instead, for higher volume requirements, tests are run from Azure Load Testing. Azure Load Testing is a cloud based solution within the DEFRA Azure Tennant that allows you to run thousands of concurrent virtual users. 
+
 ## Contents
 
 * [What you'll need](https://github.com/DEFRA/qa-test/wiki/Performance#what-youll-need)
@@ -41,10 +43,10 @@ This is what a typical JMeter test plan looks like:
 
 ![Annotated JMeter screen labelling the main features](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-test-plan-full.png)
 
-## Install JMeter
+## Install JMeter on a Mac. 
 
-* Ensure that the version of JMeter on the server you'll be executing from, and the version you're writing the tests on, will be compatible.
-* On a Mac, we recommend using [Homebrew](https://brew.sh/) to make it easier to install things. The rest of this section assumes you're using it.
+* Ensure that the version of JMeter on the server you'll be executing from, and the version you're writing the tests on, will be compatible. Azure Load Test is currently v5.6.3. 
+* On a Mac, we recommend using [Homebrew](https://brew.sh/) to make it easier to install things. The rest of this section assumes you're using it. As of writing, HomeBrew is also v5.6.3. 
 
 In Terminal, type:
 
@@ -61,6 +63,39 @@ Macintosh HD/usr/local/Cellar/jmeter
 It is also worth installing plugins to give you more options to run JMeter tests and view reports. Follow the instructions on [JMeter Plugins](https://jmeter-plugins.org/install/Install/) to do this.
 
 To start JMeter, type `jmeter` from any folder in Terminal.
+
+## Install JMeter on a PC. 
+Chocolatey does have a JMeter install, but it is often a version or more behind the latest version. At time of writing the latest stable version is v5.6.3 and Chocolatey installs v5.5. 
+
+The rest of this section assumes you want to manually install the latest version. 
+
+JMeter is a collection of jar files and so doesn't need an install. It's a matter of copying files. 
+
+On a DEFRA Laptop ensure that you have Java installed at v8 or higher. 
+
+Start a cmd prompt and type: 
+```java -version
+```
+Kill the cmd prompt (to avoid confusion later). 
+
+Create a folder on your PC which you have full rights e.g. C:\home
+
+Get the Zip containing the appropriate version of JMeter from https://jmeter.apache.org/download_jmeter.cgi
+
+Extract the content into your newly created local folder. 
+
+Press the Windows key and start typing "Env"
+Select "Edit environment variables for your account" (Do not select the one for System Variables)
+Select the "Path" variable and edit. 
+Click "New" and add the path to JMeter e.g. "C:\home\apache-jmeter-5.6.3\bin"
+"OK" / "OK". 
+
+Start a new cmd prompt. 
+Type "set PATH" and ensure you can see the JMeter path. 
+
+If you don't set the Path then comments later about running JMeter from the cmdline have to be executed from the /bin folder or you have to fully qualify the path to JMeter.bat. 
+
+Optionally, create a desktop shortcut to c:\home\apache-jmeter-5.6.3\bin\jmeter.bat and start in the same folder. 
 
 ## Create a standard test plan
 
