@@ -15,7 +15,8 @@ JMeter running on a local PC or Mac can only sustain a small number of virtual u
 ## Contents
 
 * [What you'll need](https://github.com/DEFRA/qa-test/wiki/Performance#what-youll-need)
-* [Install JMeter](https://github.com/DEFRA/qa-test/wiki/Performance#install-jmeter)
+* [Install JMeter on a Mac](https://github.com/DEFRA/qa-test/wiki/Performance#install-jmeter-on-a-mac)
+* [Install JMeter on a PC](https://github.com/DEFRA/qa-test/wiki/Performance#install-jmeter-on-a-pc)
 * [Create a standard test plan](https://github.com/DEFRA/qa-test/wiki/Performance#create-a-standard-test-plan)
 * [Configure Firefox to record tests](https://github.com/DEFRA/qa-test/wiki/Performance#configure-firefox-to-record-tests)
 * [Set up your test environment](https://github.com/DEFRA/qa-test/wiki/Performance#set-up-your-test-environment)
@@ -43,7 +44,7 @@ This is what a typical JMeter test plan looks like:
 
 ![Annotated JMeter screen labelling the main features](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-test-plan-full.png)
 
-## Install JMeter on a Mac. 
+## Install JMeter on a Mac 
 
 * Ensure that the version of JMeter on the server you'll be executing from, and the version you're writing the tests on, will be compatible. Azure Load Test is currently v5.6.3. 
 * On a Mac, we recommend using [Homebrew](https://brew.sh/) to make it easier to install things. The rest of this section assumes you're using it. As of writing, HomeBrew is also v5.6.3. 
@@ -64,7 +65,7 @@ It is also worth installing plugins to give you more options to run JMeter tests
 
 To start JMeter, type `jmeter` from any folder in Terminal.
 
-## Install JMeter on a PC. 
+## Install JMeter on a PC 
 Chocolatey does have a JMeter install, but it is often a version or more behind the latest version. At time of writing the latest stable version is v5.6.3 and Chocolatey installs v5.5. 
 
 The rest of this section assumes you want to manually install the latest version. 
