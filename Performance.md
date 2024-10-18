@@ -18,6 +18,7 @@ JMeter running on a local PC or Mac can only sustain a small number of virtual u
 * [Install JMeter on a Mac](https://github.com/DEFRA/qa-test/wiki/Performance#install-jmeter-on-a-mac)
 * [Install JMeter on a PC](https://github.com/DEFRA/qa-test/wiki/Performance#install-jmeter-on-a-pc)
 * [Create a standard test plan](https://github.com/DEFRA/qa-test/wiki/Performance#create-a-standard-test-plan)
+* [Passing JMeter parameters at start-up](https://github.com/DEFRA/qa-test/wiki/Performance#Passing-JMeter-parameters-at-start-up)
 * [Configure Firefox to record tests](https://github.com/DEFRA/qa-test/wiki/Performance#configure-firefox-to-record-tests)
 * [Set up your test environment](https://github.com/DEFRA/qa-test/wiki/Performance#set-up-your-test-environment)
 * [Record a test](https://github.com/DEFRA/qa-test/wiki/Performance#record-a-test)
@@ -26,6 +27,8 @@ JMeter running on a local PC or Mac can only sustain a small number of virtual u
 * [Make the tests repeatable](https://github.com/DEFRA/qa-test/wiki/Performance#make-the-tests-repeatable)
 * [Add assertions](https://github.com/DEFRA/qa-test/wiki/Performance#add-assertions)
 * [Run a test from the command line](https://github.com/DEFRA/qa-test/wiki/Performance#run-a-test-from-the-command-line)
+* [Passing JMeter parameters at start-up](https://github.com/DEFRA/qa-test/wiki/Performance#passing-jmeter-parameters-at-start-up)
+* [Using CSV files to pass parameters](https://github.com/DEFRA/qa-test/wiki/Performance/_edit#using-csv-files-to-pass-parameters)
 * [Upload the tests to GitHub](https://github.com/DEFRA/qa-test/wiki/Performance#upload-the-tests-to-github)
 * [Run the tests from Jenkins](https://github.com/DEFRA/qa-test/wiki/Performance#run-the-tests-from-jenkins)
 * [Review the results](https://github.com/DEFRA/qa-test/wiki/Performance#review-the-results)
@@ -113,7 +116,6 @@ Remember to save the whole test plan regularly in case JMeter crashes. This will
 |Action|Details|
 |-----|-----|
 |Add a thread group|`Right click Test Plan > Add > Threads > Thread Group`<br><br>This tells JMeter how many users send how many requests over time.  For example, 5 users starting 1 second apart, running twice.|
-|Add User Defined Variables|`Right click Test Plan > Add > Config Element > User Defined Variables`<br><br>This tells JMeter what values to use throughout all Thread Groups.|
 |Add HTTP Request Defaults|`Right click Thread Group > Add > Config Element > HTTP Request Defaults`<br><br>This defines the default properties for each request so that they don't have to be repeated in each test step. Under the HTTP Request, enter the root URL for your test environment.|
 |Add a cookie handler|`Right click Thread Group > Add > Config Element > HTTP Cookie Handler`<br><br>Required so that the tests can support cookies. This should work out of the box with no changes.|
 |Add a transaction controller|`Thread Group > Add > Logic Controller > Transaction Controller, clicking generate parent sample`<br><br>This is the "folder" where your recorded tests will be stored.|
@@ -123,48 +125,6 @@ Remember to save the whole test plan regularly in case JMeter crashes. This will
 At this stage, your test plan should hopefully look something like this:
 
 ![JMeter test plan tree](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-test-plan.png)
-
-The User Defined Variables, because it is outside the Thread Group, allows you to set variables that will be used by ALL Thread Groups. 
-
-By using the "__P" (Read a property) function it's possible to pass variables into JMeter either at the cmdline or via Azure Load Test. 
-
-Frequently used variables might be: 
-![JMeter User Defined Variables](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-user-defined-var.png)
-
-The "__P" function reads an external Property. https://jmeter.apache.org/usermanual/functions.html#__P
-
-For example "users" variable: 
-${__P(USERS,1)}
-The variable used by the rest of JMeter will be "users" (lower case). 
-The Property read from an external source is "USERS" (upper case).  
-If there is no value to "USERS", then use the default value 1. 
-
-The variables can then be used within the JMeter script, for example: 
-![JMeter Thread Group with Variables](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-thread-group-with-vars.png)
-
-To pass the Properties to JMeter, either use the cmdline and name each property or a sperate <name>.properties file containing all properties. 
-
-Cmdline example: 
-```zsh
-jmeter -n -t "../../Tests/project-name/Testplan.jmx" -JUSERS=10 -JHOST=fmp-tst.aws.defra.cloud -l ../../Tests/water-abstraction/testresults.jtl -e -o  "../../Tests/water-abstraction/htmlreport"
-```
-* -n - NonGUI mode 
-* -t - use this test plan. 
-* -J - define the property USERS=10 
-* -J - define the property HOST=fmp-tst.aws.defra.cloud. 
-* -l - put the results here. 
-* -e -o  - generate a report at the end of the run and put it in this output folder. 
-
-Cmdline .properties example:
-```zsh
-mytest.properties 
-    USERS=10
-    HOST=-fmp-tst.aws.defra.cloud 
-```
-
-```zsh
-jmeter -n -t "../../Tests/project-name/Testplan.jmx" -p ../../Tests/mytest.properties -l ../../Tests/water-abstraction/testresults.jtl -e -o  "../../Tests/water-abstraction/htmlreport"
-```
 
 ## Configure Firefox to record tests
 
@@ -186,6 +146,21 @@ For Firefox to allow you to record tests, you need to trust the certificate issu
 
 You'll need Firefox to trust the Apache certificate authority. [Certificate instructions](https://jmeter.apache.org/usermanual/component_reference.html#install_cert)
 
+
+## Set up your test environment
+
+You will want to run performance tests in an environment which is as close to live as possible. In most of our services this is the preproduction environment.
+
+However, it is important that you do not send large numbers of calls to any external services, as this will break the licence agreement we have with them. For example, if your service includes an address lookup, it is most likely calling Ordnance Survey. This is usually fine in functional testing with small volumes, but not for performance testing.
+
+Speak to your developers to work out how to mock responses for any external services.
+
+## Record a test
+
+Once you're satisfied that Firefox can record tests, go to the Test Script Recorder and click Start.
+
+Carry out the main steps you plan to run in Firefox and click Stop when finished.
+
 ## Record tests using Developer Tools to create a HAR 
 An alternative way to create JMeter scripts is to create an HTTP Archive (HAR) and use an online converter to generate a JMeter script. 
 
@@ -202,20 +177,6 @@ NOTE: Be cautious about what is in the recorded HAR as it is leaving the DEFRA n
 
 (The same warning applies to the Blazemeter Chrome Extension. It also sends the recorded steps out of DEFRA to carry out the conversion server-side at Blazemeter.)
 
-
-## Set up your test environment
-
-You will want to run performance tests in an environment which is as close to live as possible. In most of our services this is the preproduction environment.
-
-However, it is important that you do not send large numbers of calls to any external services, as this will break the licence agreement we have with them. For example, if your service includes an address lookup, it is most likely calling Ordnance Survey. This is usually fine in functional testing with small volumes, but not for performance testing.
-
-Speak to your developers to work out how to mock responses for any external services.
-
-## Record a test
-
-Once you're satisfied that Firefox can record tests, go to the Test Script Recorder and click Start.
-
-Carry out the main steps you plan to run in Firefox and click Stop when finished.
 
 ## Delete the items you don't want
 
@@ -311,6 +272,80 @@ Remember to use straight quotes (not smart quotes) here, and make sure that the 
 
 If you are re-running a test then remember to move the original HTML report first, otherwise it may get overwritten or cause an error.
 
+## Passing JMeter parameters at start-up
+
+|Action|Details|
+|-----|-----|
+|Add User Defined Variables|`Right click Test Plan > Add > Config Element > User Defined Variables`<br><br>This tells JMeter what values to use throughout all Thread Groups.|
+
+The User Defined Variables, because it is outside the Thread Group, allows you to set variables that will be used by ALL Thread Groups. 
+
+By using the "__P" (Read a property) function it's possible to pass variables into JMeter either at the cmdline or via Azure Load Test. 
+
+Frequently used variables might be: 
+
+![JMeter User Defined Variables](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-user-defined-var.png)
+
+The Simplified Property "__P" function reads an external Property in JMeter. https://jmeter.apache.org/usermanual/functions.html#__P
+
+For example "users" variable: 
+${__P(USERS,1)}
+The variable used by the rest of JMeter will be "users" (lower case). 
+The Property read from an external source is "USERS" (upper case).  
+If there is no value to "USERS", then use the default value 1. 
+
+The variables can then be used within the JMeter script, for example: 
+![JMeter Thread Group with Variables](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-thread-group-with-vars.png)
+
+To pass the Properties to JMeter on a local PC or Mac, either use the cmdline and name each property or a sperate <name>.properties file containing all properties. 
+
+Cmdline example: 
+```zsh
+jmeter -n -t "../../Tests/project-name/Testplan.jmx" -JUSERS=10 -JHOST=fmp-tst.aws.defra.cloud -l ../../Tests/water-abstraction/testresults.jtl -e -o  "../../Tests/water-abstraction/htmlreport"
+```
+* -n - NonGUI mode 
+* -t - use this test plan. 
+* -J - define the property USERS=10 
+* -J - define the property HOST=fmp-tst.aws.defra.cloud. 
+* -l - put the results here. 
+* -e -o  - generate a report at the end of the run and put it in this output folder. 
+
+Cmdline .properties example:
+```zsh
+mytest.properties 
+    USERS=10
+    HOST=-fmp-tst.aws.defra.cloud 
+```
+
+Use the "-p" switch to identify the .properties file for JMeter to read at start-up. 
+
+```zsh
+jmeter -n -t "../../Tests/project-name/Testplan.jmx" -p ../../Tests/mytest.properties -l ../../Tests/water-abstraction/testresults.jtl -e -o  "../../Tests/water-abstraction/htmlreport"
+```
+
+For Azure Load Testing, upload the properties file together with the JMeter script in the ALT test configuration. Ensure that the File Relevance is set to "User properties". 
+
+![JMeter ALT properties file](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-alt-properties.png)
+
+## Using CSV files to pass parameters
+|Action|Details|
+|-----|-----|
+|Add CSV Data Set Config|`Right click Test Plan > Add > Config Element > CSV Data Set Config`<br><br>This tells JMeter about an external CSV file to read from while iterating through a test. |
+
+See https://jmeter.apache.org/usermanual/component_reference.html#CSV_Data_Set_Config
+
+![JMeter CSV Data Set Config](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-csvdatasetconfig.png)
+
+Depending on the settings, each cycle through the test thread reads the next line of the CSV and assigns each field to a variable to be used in that cycle. For example, a list of postcodes or grid references to cycle through. 
+
+As usual, the read in variable is used in subsequent steps of the script as ${<variable name>}.
+
+There can be more than one CSV Data Set Config per test.
+
+If you're running JMeter locally, you can add the path to the CSV. Alternatively JMeter will look in /bin by default. 
+
+For ALT, make sure no path is specified in the JMeter script and upload the CSV at the same time as uploading the script and user.properties. 
+
 ## Upload the tests to GitHub
 
 JMeter tests are stored in a private repository. Contact another member of the team for access.
@@ -325,7 +360,21 @@ The easiest way to set this up is to follow an existing example - speak to anoth
 
 ## Review the results
 
-Once the tests have finished running, you can open your test plan in the JMeter GUI and add any graphs to help you visualise the results. Under the graph you've chosen, load data from the test results file. This will have a .jtl extension.
+For tests started from the cmdline on a local machine, you specified a raw results file in the cmdline with the -l option. 
+```zsh
+jmeter -n -t "../../Tests/project-name/Testplan.jmx" -p ../../Tests/mytest.properties -l ../../Tests/water-abstraction/testresults.jtl -e -o  "../../Tests/water-abstraction/htmlreport"
+```
+Once the tests have finished running, JMeter will have produced a results file with a .jtl extension. 
+
+The -e -o options told JMeter to create an HTML based report including graphs in the location you specified. 
+
+For Azure Load Test, results are graphically displayed after the test (and during the test run). The interface also allows you to access the raw results. 
+![ALT Raw results](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-alt-results.png)
+
+
+If you'd prefer to analyse the raw results instead of the auto-generated report or Azure's reporting, you can use 'listeners'. 
+
+In the JMeter GUI, create a new blank test (File > New) and add any graphs to help you visualise the results. 
 
 `Right click Thread Group > Add > Listener` and choose the graphs you want.
 
@@ -337,11 +386,17 @@ The following graphs have been found to be useful in the past:
 
 You may need to install these on top of JMeter. Use Options > Plugin Manager to find and install these. On older versions of JMeter these graphs are prefixed with `jp@gc`
 
+In each listener, click browse and find the .jtl results file. 
+
 Take care not to open more graphs than you need at once, as they can cause JMeter to become unresponsive.
+
+If you've added listeners to your main test script, you should disable or remove listeners before trying to run a test at load. 
+
+As well as JMeter results describing how long the application took to response and at what rate, you should also talk to the relevant WebOps / DevOps to get access to Logic Monitor (or equivalent) and analyse resource consumption alongside response times and throughput. 
 
 ## Pitfalls
 
-* If the versions of JMeter you use to write and run the tests are significantly different, they may not work. Try to use the same version where possible, or at least the same major version (such as version 5.x.x)
+* If the versions of JMeter you use to write and run the tests are significantly different, they may not work. Try to use the same version where possible, or at least the same major version (such as current version 5.6.3) matching Azure Load Test. 
 * On older versions of JMeter, there is an icon of a floppy disk with a pencil on it. DO NOT CLICK THIS. It can overwrite your test suite with a single element from it, making you lose your work.
 * Test reports will not be generated if there are output files from a previous run in the output folders. Make sure that all required folders exist, but are empty, before running a test.
 * HTML reports don't work in IE11. Use Firefox instead.
