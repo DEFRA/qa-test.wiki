@@ -1,8 +1,8 @@
 This page covers setting up and running performance testing using JMeter.
 
-JMeter is open-source software and works by simulating high volumes of HTTP (Hypertext Transfer Protocol) requests (usually POST requests) to a web server, and provides a way to view the outputs.
+JMeter is open-source software and works by simulating high volumes of HTTP (Hypertext Transfer Protocol) requests (usually POST requests) to a web server, and provides a way to view the outputs. JMeter also supports other protocols allowing you to test APIs, JDBC/Databases, FTP amongst others. 
 
-It allows you to record test steps, edit each request, and then execute the test using a given number of threads (users).
+JMeter allows you to record test steps, edit each request, and then execute the test using a given number of threads (virtual users).
 
 While there is plenty of documentation on the web, this page intends to show what's important for testing GOV.UK services and common pitfalls, without going into unnecessary detail.
 
@@ -70,7 +70,7 @@ It is also worth installing plugins to give you more options to run JMeter tests
 To start JMeter, type `jmeter` from any folder in Terminal.
 
 ## Install JMeter on a PC 
-Chocolatey does have a JMeter install, but it is often a version or more behind the latest version. At time of writing the latest stable version is v5.6.3 and Chocolatey installs v5.5. 
+Chocolatey does have a JMeter install, but it is often a version or more behind the latest version. At time of writing the latest stable version of JMeter is v5.6.3 and Chocolatey installs v5.5. 
 
 The rest of this section assumes you want to manually install the latest version. 
 
@@ -168,8 +168,9 @@ The out-of-the-box recording feature of JMeter requires the ability to change br
 
 Blazemeter offers a Chrome browser extension to record traffic and create JMeter scripts. Again, adding extensions isn’t permitted on DEFRA PCs. 
 
-Instead, use Developer Tools. 
-Step through the browser steps. 
+Instead, use Developer Tools in either Edge or Chrome. 
+In Edge or Chrome, click the three dots "..." / More Tools / Developer Tools (Ctrl-Shift-i) 
+Step through the browser steps for your transaction. 
 Right click on the recorded steps in Developer Tools and select “Save All as HAR with content”.  
 Follow the instructions here: [JMX Converter](https://help.blazemeter.com/docs/guide/integrations-jmx-converter.htm?TocPath=Test%20Creation%20Tools%7C_____3#Converti)  to convert the HAR into a JMeter script. 
 
@@ -180,7 +181,7 @@ NOTE: Be cautious about what is in the recorded HAR as it is leaving the DEFRA n
 
 ## Delete the items you don't want
 
-At each step, JMeter will generate more files than you actually need to run the tests.
+Recording via Firefox, the Chrome extension or via HAR, JMeter will generate more files than you actually need to run the tests.
 
 You should be able to delete the following:
 
@@ -189,7 +190,7 @@ You should be able to delete the following:
 * Some GET requests. Particularly where a services uses redirects, each page may include both a GET and POST request. Unless you need the GET request to navigate from one page to another, you will mainly only need the POST requests to rerun the tests. It's usually fine to delete any GET requests which are greyed out (disabled) by default.
 * Redirects. Some services include automatic redirects as part of a journey. For example, there might be a session token included in the URL, and accessing the /start link redirects to /(token)/start. You should make the POST request from the original URL in JMeter and ignore the redirect URL.
 * Cascading Style Sheet files (CSS)
-* Images
+* Images and other static assets (Devs may be able to advise on content). 
 
 If you accidentally delete something you needed, you can always re-record that step and drag it to the right place.
 
@@ -397,7 +398,7 @@ As well as JMeter results describing how long the application took to response a
 ## Pitfalls
 
 * If the versions of JMeter you use to write and run the tests are significantly different, they may not work. Try to use the same version where possible, or at least the same major version (such as current version 5.6.3) matching Azure Load Test. 
-* On older versions of JMeter, there is an icon of a floppy disk with a pencil on it. DO NOT CLICK THIS. It can overwrite your test suite with a single element from it, making you lose your work.
+* On older versions of JMeter, there is an icon of a floppy disk with a pencil on it. DO NOT CLICK THIS. It can overwrite your test suite with a single element from it, making you lose your work. JMeter keeps a backup of previous script versions in a /backup folder e.g. .\apache-jmeter-5.6.3\backups.
 * Test reports will not be generated if there are output files from a previous run in the output folders. Make sure that all required folders exist, but are empty, before running a test.
-* HTML reports don't work in IE11. Use Firefox instead.
-* Variables cannot be redefined during execution. [More advice on variables](https://jmeter.apache.org/usermanual/test_plan.html#properties). If you want to change a parameter during execution, you can add a "User Parameter" preprocessor to the appropriate step instead.
+* HTML reports don't work in IE11. Use Edge, Chrome or Firefox.
+* Be cautious about how variables are defined and used within a test script. [More advice on variables](https://jmeter.apache.org/usermanual/test_plan.html#properties). If you want to change a parameter during execution, you can add a "User Parameter" pre-processor to the appropriate step instead.
