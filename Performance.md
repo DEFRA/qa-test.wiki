@@ -181,7 +181,7 @@ NOTE: Be cautious about what is in the recorded HAR as it is leaving the DEFRA n
 
 ## Delete the items you don't want
 
-Recording via Firefox, the Chrome extension or via HAR, JMeter will generate more files than you actually need to run the tests.
+Recording via Firefox, the Chrome extension or via HAR, JMeter will generate more samples than you actually need to run the tests.
 
 You should be able to delete the following:
 
@@ -205,14 +205,20 @@ You will often need to read a dynamically-generated token, which changes on ever
 While the exact process varies by service, the process usually follows a similar pattern. Here are two examples of passing a token through a journey:
 
 ### Passing a token generated in the HTML
+_Note: There are two ways of extracting text from responses to pass on to subsequent steps. They are "Regular Expression Extractor" and the recently introduced "Boundary Extractor".  Boundary Extractor is faster to execute and uses less compute resource for simple matching. Regular Expression Extractor allows complex RegEx expressions at the cost of execution time and compute resource. The below instructions are illustrated with Regular Expression Extractor but could be replaced by Boundary Extractor._
+_For more detail see: https://www.blazemeter.com/blog/jmeter-boundary-extractor._
+
+_Other Extractors are available including JSON Extractor and XPath Extractor._
 
 Sometimes, a token will appear in the HTML first POST request and will need to be passed through the journey in all subsequent POST requests.
 
 1. Run the tests once and go to the results tree.
 
-2. Find the first step where a token appears in the HTML.
+2. Find the first step where a token appears in the HTML. 
 
-3. Use trial and error to find a regular expression (regex) which matches the HTML containing the token, for example, `_token" value="(.*)"`. The expression `(.*)` means any number of any characters, and represents the gap which contains the token:
+3. Set the type to "RegExp Tester" and use trial and error to find a regular expression (regex) which matches the HTML containing the token, for example, `_token" value="(.*)"`. The expression `(.*)` means any number of any characters, and represents the gap which contains the token:
+
+![Result Tree type](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-regex1.png)
 ![Searching for token value using a regular expression](https://github.com/DEFRA/qa-test/blob/master/images/jmeter-token-regex.png)
 
 4. Under the same test step that was viewed in the results tree, add a Regular Expression Extractor. Include the regex you used in the last step and set the variable name to match the name of the token, for example, `example_token`. Under template, set `$1$`. The other values are optional:
@@ -228,6 +234,7 @@ If not then re-run the test and look at the response. If you see an error such a
 ### Passing a token through a URL
 
 Sometimes a token generated at the start of a journey will be included in the URL and need to be included in all subsequent URLs.
+_Note: As above, Regular Expression Extractor is used in this example, but the more recent Boundary Extractor is faster and more efficient for simple cases like this. _
 
 1. Looking at the results tree, find the first step which introduces a new token. For example, something that gets included in every URL when running through a user journey.
 
