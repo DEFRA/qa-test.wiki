@@ -1,0 +1,18 @@
+### Training/Videos
+
+A useful beginner course, requires free sign-up. [Course | Introduction to Web Accessibility | edX](https://learning.edx.org/course/course-v1:W3Cx+WAI0.1x+3T2019/home)<br>Contains links to many videos. [Web Accessibility Training Videos and Webinars | WCAG](https://www.wcag.com/resource/web-accessibility-training-videos-and-webinars/)<br>A very good interactive resource [Learn Accessible Web Design (scrimba.com)](https://v2.scrimba.com/learn-accessible-web-design-c031)<br>
+Covers testing for the new success criteria introduced in WCAG2.2 [Intopia Webinar: Testing for WCAG 2.2 (youtube.com)](https://www.youtube.com/watch?v=uQ0BRu6cLOg)<br>A useful video around accessibility testing on mobile [Rob Whitaker - Mobile accessibility testing (youtube.com)](https://www.youtube.com/watch?v=VcJ6re3Hro4)
+
+### Tools
+A bookmarklet is a bookmark stored in a web browser that contains JavaScript commands that add new features to the browser. These can be used to test accessibility features.<br>
+[A11y bookmarklets | A11y Tools (a11y-tools.com)](https://a11y-tools.com/bookmarklets/)<br>
+[52 Accessibility Bookmarklets You Can Use For A11Y Testing • DigitalA11Y](https://www.digitala11y.com/accessibility-bookmarklets-testing/)<br>
+[text spacing bookmarklet (codepen.io)](https://codepen.io/stevef/pen/YLMqbo/)
+
+WAVE is a web accessibility evaluation tool developed by Web Accessibility in Mind (WebAIM) that provides visual feedback about the accessibility of your web content by injecting icons and indicators into your page.<br>[WAVE Chrome, Firefox, and Edge Extensions(webaim.org)](https://wave.webaim.org/extension/)
+
+A tool to verify colour contrast.<br>[WebAIM: Contrast Checker](https://webaim.org/resources/contrastchecker/)
+
+### Further Reading
+[Accessibility Resources and Code Examples](https://dequeuniversity.com/resources/)<br>[Core Concepts Digital Accessibility Washington State University (wsu.edu)](https://wsu.edu/digital-accessibility/core-concepts/)<br>[Roadmap to Learning Digital Accessibility - Google Docs](https://docs.google.com/document/d/1ejnuJRLAKJRNt_ofrl2dR7tENYa5HP3Luw1zrOEPjq8/edit#heading=h.dgow10svz229)<br>[Accessibility strategy – GOV.UK Design System (design-system.service.gov.uk)](https://design-system.service.gov.uk/accessibility/accessibility-strategy/)<br>[WebAIM: WebAIM's WCAG 2 Checklist](https://webaim.org/standards/wcag/checklist)<br>[Web Content Accessibility Guidelines (WCAG) 2.2 (w3.org)](https://www.w3.org/TR/WCAG22/)<br>
+[Understanding WCAG 2.2 - Service Manual - GOV.UK (www.gov.uk)](https://www.gov.uk/service-manual/helping-people-to-use-your-service/understanding-wcag)<br>[Patterns | APG | WAI | W3C](https://www.w3.org/WAI/ARIA/apg/patterns/)<br>[Defra Accessibility Resources (defra-design.github.io)](https://defra-design.github.io/accessibility/)<br>[WebAIM: Using Narrator to Evaluate Web Accessibility](https://webaim.org/articles/narrator/)<br>[Assistive technology testing - DWP Accessibility Manual](https://accessibility-manual.dwp.gov.uk/tools-and-resources/assistive-technology-testing)<br>[Accessibility properties for Power Apps - Power Apps | Microsoft Learn](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/properties-accessibility)<br>[Mobile Testing - AccessibilityOz](https://www.accessibilityoz.com/resources/mobile-testing/)<br>[Short Guide on Mobile Accessibility Testing For IOS Apps | HolisticA11Y](https://holistica11y.com/ios-accessibility-testing-checklist/)<br>[Generate an Accessibility Statement | Web Accessibility Initiative (WAI) | W3C](https://www.w3.org/WAI/planning/statements/generator/#create)
