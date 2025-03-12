@@ -7,7 +7,7 @@ Covers testing for the new success criteria introduced in WCAG2.2 [Intopia Webin
 A bookmarklet is a bookmark stored in a web browser that contains JavaScript commands that add new features to the browser. These can be used to test accessibility features.<br>
 [A11y bookmarklets | A11y Tools (a11y-tools.com)](https://a11y-tools.com/bookmarklets/)<br>
 [52 Accessibility Bookmarklets You Can Use For A11Y Testing • DigitalA11Y](https://www.digitala11y.com/accessibility-bookmarklets-testing/)<br>
-[text spacing bookmarklet (codepen.io)](https://codepen.io/stevef/pen/YLMqbo/)
+[text spacing bookmarklet (codepen.io)](https://codepen.io/stevef/pen/YLMqbo/)<br>[Target Size bookmarklet](https://cdpn.io/pen/debug/YzdwWZw)
 
 WAVE is a web accessibility evaluation tool developed by Web Accessibility in Mind (WebAIM) that provides visual feedback about the accessibility of your web content by injecting icons and indicators into your page.<br>[WAVE Chrome, Firefox, and Edge Extensions(webaim.org)](https://wave.webaim.org/extension/)
 
