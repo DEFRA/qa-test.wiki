@@ -70,7 +70,6 @@ Defra colleagues have attended the following courses and found them useful:
 ## More links
 
 * [Colour contrast checker](https://contrast-checker.glitch.me/)
-* [What's new in WCAG 2.1](https://www.w3.org/WAI/standards-guidelines/wcag/new-in-21/)
 * [Léonie Watson's blog](https://tink.uk/) - regular insights from a web accessibility expert
 * [GOV.UK accessibility test tool comparison](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
 * [The A11y Project](https://a11yproject.com/): A community-driven effort to make web accessibility easier
