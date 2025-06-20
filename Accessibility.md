@@ -65,7 +65,6 @@ Defra colleagues have attended the following courses and found them useful:
 
 * [Upcoming government training](https://designnotes.blog.gov.uk/events-and-training-in-the-user-centred-design-community/) including the Introduction to Accessibility
 * [Introduction to web accessibility by Inviqa (formerly Webcredible)](https://inviqa.com/what-we-do/training/web-accessibility-training)
-* [Udacity: web accessibility course](https://eu.udacity.com/course/web-accessibility--ud891) (free online course for those with a grounding in HTML, CSS and Javascript)
 * [Government user-centred design training is not currently available](https://www.gov.uk/service-manual/design/user-centred-design-training-and-events).
 
 ## More links
