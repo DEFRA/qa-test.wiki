@@ -58,7 +58,6 @@ Example Defra accessibility statements for [Waste Exemptions](https://wasteexemp
 * [WebAIM guidance on web accessibility testing](https://webaim.org/resources/evalquickref/)
 * [Microsoft's Inclusive 101 guide](https://www.microsoft.com/design/inclusive/)
 * [Experiences from an assistive technology user in government](https://accessibility.blog.gov.uk/2016/07/01/accessibility-and-me-chris-moore/)
-* [Videos by assistive technology users](http://digitalaccessibilitycentre.org/index.php/videos) from the Digital Accessibility Centre
 
 ## Training
 
